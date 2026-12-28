@@ -1,0 +1,63 @@
+{% load static %}<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Rangeplan · Fuel and route planner</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="{% static 'vendor/leaflet/leaflet.css' %}">
+<link rel="stylesheet" href="{% static 'planner/map.css' %}">
+<script defer src="{% static 'vendor/leaflet/leaflet.js' %}"></script>
+<script defer src="{% static 'planner/map.js' %}"></script>
+</head>
+<body>
+<header>
+  <a class="logo" href="/" aria-label="Rangeplan home">
+    <svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#075845"/><path d="M8 25 16 11h5a5 5 0 0 1 0 10h-5m3 0 5 5" stroke="#fff" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="25.6" cy="26" r="3.3" fill="#ffc264"/></svg>
+    Rangeplan
+  </a>
+  <span class="divider"></span><span class="product">Fuel planner</span>
+  <nav>
+    <button id="copy" disabled><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l2-2"/></svg><span>Copy link</span></button>
+    <a id="json" href="/api/route/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>View JSON</a>
+  </nav>
+</header>
+<main>
+  <section id="panel">
+    <form id="form">
+      <div class="waypoints">
+        <label><span class="origin"></span><span class="sr">Start</span><input value="Chicago, IL" aria-label="Start" name="start" placeholder="From · city, ZIP or lat, lon" autocomplete="off" list="starts" required maxlength="120"></label>
+        <label><span class="end"></span><span class="sr">Finish</span><input value="Denver, CO" aria-label="Finish" name="finish" placeholder="To · city, ZIP or lat, lon" autocomplete="off" list="finishes" required maxlength="120"></label>
+        <datalist id="starts"></datalist><datalist id="finishes"></datalist>
+        <button id="swap" type="button" title="Swap locations" aria-label="Swap locations"><svg viewBox="0 0 24 24"><path d="M7 20V4m-4 4 4-4 4 4m6-4v16m-4-4 4 4 4-4"/></svg></button>
+      </div>
+      <button id="submit" type="submit">Plan route <svg viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+      <div id="error" role="alert" hidden></div>
+    </form>
+    <div id="result" hidden>
+      <div class="summary">
+        <div class="headline"><div><span class="eyebrow">Estimated fuel cost</span><div id="cost"></div></div>
+          <div class="breakdown"><div>At departure <b id="initial"></b></div><div>En route <b id="road"></b></div></div>
+        </div>
+        <div class="stats">
+          <div><span>Distance</span><b id="distance"></b></div>
+          <div><span>Drive time</span><b id="duration"></b></div>
+          <div><span>Fuel used</span><b id="gallons"></b></div>
+        </div>
+      </div>
+      <div class="schedule">
+        <div class="section-title"><h1>Fuel stops <span id="count"></span></h1><span id="spec">500 mi range · 10 mpg</span></div>
+        <div id="stops"></div>
+        <details><summary>How fuel costs are calculated</summary><p id="method"></p><p>Stops use matched OpenStreetMap locations and prices from the supplied file. Prices and availability can change. Verify each stop before driving.</p></details>
+      </div>
+    </div>
+    <div id="status" role="status">Finding your route…</div>
+  </section>
+  <section id="map" aria-label="Interactive driving route">
+    <button id="fit" title="Fit whole trip" aria-label="Fit whole trip"><svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5m0 6v5h-5M9 20H4v-5"/></svg></button>
+    <div class="legend"><i class="line"></i>Route<i class="pump"></i>Fuel stop</div>
+  </section>
+</main>
+</body>
+</html>

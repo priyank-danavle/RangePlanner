@@ -1,0 +1,205 @@
+{
+  "info": {
+    "name": "Rangeplan · Fuel routing",
+    "description": "Start Django locally. Change baseUrl if using a different port. The first two requests exercise the same plan through POST and GET.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8741"
+    }
+  ],
+  "item": [
+    {
+      "name": "Chicago to Denver · multiple stops",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/route/",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"start\": \"Chicago, IL\",\n  \"finish\": \"Denver, CO\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const trip = pm.response.json();",
+              "pm.test(\"OK\", () => pm.response.to.have.status(200));",
+              "pm.test(\"GeoJSON and map URL\", () => {",
+              "    pm.expect(trip.geometry.type).to.eql(\"LineString\");",
+              "    pm.expect(trip.geometry.coordinates.length).to.be.above(1);",
+              "    pm.expect(trip.map_url).to.include(\"?start=\");",
+              "});",
+              "pm.test(\"Every leg is within 500 miles\", () => {",
+              "    pm.expect(trip.leg_miles.length).to.eql(trip.fuel_stops.length + 1);",
+              "    trip.leg_miles.forEach(d => pm.expect(d).to.be.within(0, 500));",
+              "});",
+              "pm.test(\"Receipts match total and 10 mpg\", () => {",
+              "    const dollars = trip.fuel_stops.reduce((v,s) => v + s.cost_usd, 0);",
+              "    const gallons = trip.fuel_stops.reduce((v,s) => v + s.gallons, trip.departure_fuel.gallons);",
+              "    pm.expect(dollars).to.be.closeTo(trip.en_route_cost_usd, 0.001);",
+              "    pm.expect(dollars + trip.departure_fuel.cost_usd).to.be.closeTo(trip.total_fuel_cost_usd, 0.001);",
+              "    pm.expect(gallons).to.be.closeTo(trip.distance_miles/10, 0.001);",
+              "    trip.fuel_stops.forEach(s => pm.expect(s.arrival_gallons + s.gallons).to.be.at.most(50.00001));",
+              "});",
+              "",
+              "pm.test(\"Multiple purchases in at most three calls\", () => {",
+              "    pm.expect(trip.fuel_stops.length).to.be.at.least(2);",
+              "    pm.expect(trip.routing_calls).to.be.within(0, 3);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Repeat trip · cached GET",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/api/route/?start=Chicago%2C+IL&finish=Denver%2C+CO",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "route",
+            ""
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "Chicago, IL"
+            },
+            {
+              "key": "finish",
+              "value": "Denver, CO"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Repeat uses zero routing calls\", () => {",
+              "    pm.response.to.have.status(200);",
+              "    pm.expect(pm.response.json().cached).to.eql(true);",
+              "    pm.expect(pm.response.json().routing_calls).to.eql(0);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Boston to New York · short trip",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/route/",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"start\": \"Boston, MA\",\n  \"finish\": \"New York, NY\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const trip = pm.response.json();",
+              "pm.test(\"OK\", () => pm.response.to.have.status(200));",
+              "pm.test(\"GeoJSON and map URL\", () => {",
+              "    pm.expect(trip.geometry.type).to.eql(\"LineString\");",
+              "    pm.expect(trip.geometry.coordinates.length).to.be.above(1);",
+              "    pm.expect(trip.map_url).to.include(\"?start=\");",
+              "});",
+              "pm.test(\"Every leg is within 500 miles\", () => {",
+              "    pm.expect(trip.leg_miles.length).to.eql(trip.fuel_stops.length + 1);",
+              "    trip.leg_miles.forEach(d => pm.expect(d).to.be.within(0, 500));",
+              "});",
+              "pm.test(\"Receipts match total and 10 mpg\", () => {",
+              "    const dollars = trip.fuel_stops.reduce((v,s) => v + s.cost_usd, 0);",
+              "    const gallons = trip.fuel_stops.reduce((v,s) => v + s.gallons, trip.departure_fuel.gallons);",
+              "    pm.expect(dollars).to.be.closeTo(trip.en_route_cost_usd, 0.001);",
+              "    pm.expect(dollars + trip.departure_fuel.cost_usd).to.be.closeTo(trip.total_fuel_cost_usd, 0.001);",
+              "    pm.expect(gallons).to.be.closeTo(trip.distance_miles/10, 0.001);",
+              "    trip.fuel_stops.forEach(s => pm.expect(s.arrival_gallons + s.gallons).to.be.at.most(50.00001));",
+              "});",
+              "",
+              "pm.test(\"One tank covers the trip\", () => {",
+              "    pm.expect(trip.fuel_stops).to.be.empty;",
+              "    pm.expect(trip.routing_calls).to.be.at.most(1);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reject a non-US location",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/route/",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"start\": \"Toronto, ON\",\n  \"finish\": \"Chicago, IL\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Reject Canadian province\", () => {",
+              "    pm.response.to.have.status(400);",
+              "    pm.expect(pm.response.json().error.code).to.eql(\"invalid_state\");",
+              "});"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

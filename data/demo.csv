@@ -1,0 +1,2317 @@
+OPIS Truckstop ID,Truckstop Name,Address,City,State,Rack ID,Retail Price
+20,Demo station 20,Simulated price,Gila Bend,AZ,,3.60
+46,Demo station 46,Simulated price,Shorter,AL,,3.93
+81,Demo station 81,Simulated price,Ellenton,FL,,3.51
+105,Demo station 105,Simulated price,Bridgeport,MI,,3.06
+127,Demo station 127,Simulated price,Henderson,KY,,3.39
+135,Demo station 135,Simulated price,Atkinson,IL,,3.45
+147,Demo station 147,Simulated price,Daleville,IN,,3.52
+184,Demo station 184,Simulated price,Council Bluffs,IA,,3.74
+198,Demo station 198,Simulated price,Atwood,CO,,3.65
+199,Demo station 199,Simulated price,Salina,KS,,4.10
+203,Demo station 203,Simulated price,Highland,IN,,3.89
+207,Demo station 207,Simulated price,Sardinia,OH,,3.70
+216,Demo station 216,Simulated price,Gulf Hills,MS,,3.19
+248,Demo station 248,Simulated price,New Orleans,LA,,2.90
+263,Demo station 263,Simulated price,Bridgman,MI,,3.97
+269,Demo station 269,Simulated price,Monroe,MI,,3.79
+289,Demo station 289,Simulated price,Eudora,KS,,4.05
+293,Demo station 293,Simulated price,Matfield Green,KS,,3.52
+309,Demo station 309,Simulated price,Kansas City,KS,,3.62
+326,Demo station 326,Simulated price,Willard,UT,,3.72
+341,Demo station 341,Simulated price,Saint Johns,FL,,3.24
+387,Demo station 387,Simulated price,Fortuna Foothills,AZ,,3.18
+388,Demo station 388,Simulated price,Galena,OH,,3.05
+407,Demo station 407,Simulated price,Lemoyne,OH,,4.09
+421,Demo station 421,Simulated price,Forest Park,OK,,4.12
+460,Demo station 460,Simulated price,Gilbert,SC,,2.98
+461,Demo station 461,Simulated price,Brookdale,SC,,3.53
+469,Demo station 469,Simulated price,Alamosa,CO,,3.42
+474,Demo station 474,Simulated price,Toomsuba,MS,,3.76
+491,Demo station 491,Simulated price,Heiskell,TN,,3.10
+509,Demo station 509,Simulated price,Van Horn,TX,,3.91
+523,Demo station 523,Simulated price,Gainesville,GA,,3.65
+557,Demo station 557,Simulated price,Dalzell,IL,,4.10
+572,Demo station 572,Simulated price,Fort Wayne,IN,,3.24
+578,Demo station 578,Simulated price,Troutdale,OR,,3.12
+579,Demo station 579,Simulated price,Rock Springs,WY,,4.02
+588,Demo station 588,Simulated price,Cottondale,AL,,3.62
+599,Demo station 599,Simulated price,Sidney,NE,,3.60
+614,Demo station 614,Simulated price,Maybrook,NY,,3.42
+651,Demo station 651,Simulated price,Holladay,TN,,4.04
+815,Demo station 815,Simulated price,Barneveld,WI,,2.96
+855,Demo station 855,Simulated price,Great Lakes,IL,,4.01
+908,Demo station 908,Simulated price,Indian Springs Village,AL,,3.92
+912,Demo station 912,Simulated price,Mc Calla,AL,,3.39
+936,Demo station 936,Simulated price,Conway,AR,,3.17
+977,Demo station 977,Simulated price,Quartzsite,AZ,,3.75
+1043,Demo station 1043,Simulated price,Lulu,FL,,3.50
+1047,Demo station 1047,Simulated price,Marianna,FL,,3.87
+1106,Demo station 1106,Simulated price,Boneville,GA,,3.37
+1115,Demo station 1115,Simulated price,Parkersburg,IA,,4.03
+1136,Demo station 1136,Simulated price,Oakwood,IL,,2.92
+1140,Demo station 1140,Simulated price,Divernon,IL,,3.08
+1149,Demo station 1149,Simulated price,Cumberland,IN,,3.99
+1151,Demo station 1151,Simulated price,Shirley,IN,,3.73
+1157,Demo station 1157,Simulated price,Riley,IN,,3.65
+1163,Demo station 1163,Simulated price,Emporia,KS,,3.83
+1176,Demo station 1176,Simulated price,Georgetown,KY,,3.20
+1179,Demo station 1179,Simulated price,Lebanon Junction,KY,,2.91
+1202,Demo station 1202,Simulated price,Perryville,MD,,3.64
+1217,Demo station 1217,Simulated price,Austin,MN,,3.58
+1218,Demo station 1218,Simulated price,Pillager,MN,,4.06
+1225,Demo station 1225,Simulated price,Bowling Green,MO,,3.62
+1251,Demo station 1251,Simulated price,Corinth,MS,,4.05
+1256,Demo station 1256,Simulated price,Greenville,MS,,3.77
+1304,Demo station 1304,Simulated price,Woodlawn,NC,,3.33
+1325,Demo station 1325,Simulated price,Myrtle Grove,NC,,3.53
+1342,Demo station 1342,Simulated price,Lake Hiawatha,NJ,,3.52
+1356,Demo station 1356,Simulated price,Milan,NM,,3.75
+1372,Demo station 1372,Simulated price,Canton,OH,,3.89
+1376,Demo station 1376,Simulated price,Cridersville,OH,,3.18
+1384,Demo station 1384,Simulated price,Montpelier,OH,,3.17
+1404,Demo station 1404,Simulated price,Perrysville,IN,,3.62
+1428,Demo station 1428,Simulated price,Dayton,IN,,3.80
+1444,Demo station 1444,Simulated price,Lugoff,SC,,3.36
+1445,Demo station 1445,Simulated price,Fox Farm-College,WY,,4.09
+1447,Demo station 1447,Simulated price,Chesnee,SC,,4.12
+1464,Demo station 1464,Simulated price,Lexington,SC,,3.16
+1479,Demo station 1479,Simulated price,Startex,SC,,3.92
+1546,Demo station 1546,Simulated price,Dilley,TX,,3.83
+1548,Demo station 1548,Simulated price,Dumas,TX,,3.63
+1579,Demo station 1579,Simulated price,Butte,MT,,2.94
+1582,Demo station 1582,Simulated price,Bushland,TX,,3.72
+1596,Demo station 1596,Simulated price,Fort Wingate,NM,,3.59
+1610,Demo station 1610,Simulated price,O'Donnell Heights,MD,,4.07
+1621,Demo station 1621,Simulated price,Forestdale,AL,,3.49
+1625,Demo station 1625,Simulated price,Bowman,SC,,4.05
+1632,Demo station 1632,Simulated price,Mesilla,NM,,3.86
+1634,Demo station 1634,Simulated price,Caledonia,WI,,3.41
+1646,Demo station 1646,Simulated price,Plymouth,IN,,3.53
+1653,Demo station 1653,Simulated price,Chicago,IL,,3.19
+1654,Demo station 1654,Simulated price,Cameron,TX,,2.99
+1661,Demo station 1661,Simulated price,Calhoun,LA,,4.00
+1753,Demo station 1753,Simulated price,Abbott,TX,,3.08
+1791,Demo station 1791,Simulated price,Midland,TX,,3.49
+1807,Demo station 1807,Simulated price,Claude,TX,,3.65
+1832,Demo station 1832,Simulated price,Hattiesburg,MS,,2.93
+1858,Demo station 1858,Simulated price,China Grove,TX,,3.03
+1861,Demo station 1861,Simulated price,Hackberry,AZ,,3.00
+1889,Demo station 1889,Simulated price,Stratford,TX,,4.09
+1914,Demo station 1914,Simulated price,Green River,UT,,3.36
+1930,Demo station 1930,Simulated price,Wellington,KS,,3.51
+1944,Demo station 1944,Simulated price,Lambsburg,VA,,4.02
+1950,Demo station 1950,Simulated price,Dahlgren,VA,,3.45
+1956,Demo station 1956,Simulated price,Toms Brook,VA,,4.02
+1958,Demo station 1958,Simulated price,Fort Chiswell,VA,,3.37
+1962,Demo station 1962,Simulated price,Grayson,KY,,4.10
+1983,Demo station 1983,Simulated price,Bloomer,WI,,3.72
+2009,Demo station 2009,Simulated price,Oostburg,WI,,3.46
+2020,Demo station 2020,Simulated price,Bruceton Mills,WV,,3.18
+2044,Demo station 2044,Simulated price,Wamsutter,WY,,3.29
+2088,Demo station 2088,Simulated price,Richfield,UT,,3.31
+2167,Demo station 2167,Simulated price,Saint Augusta,MN,,3.68
+2182,Demo station 2182,Simulated price,Raphine,VA,,3.25
+2209,Demo station 2209,Simulated price,Little Rock,AR,,3.78
+2219,Demo station 2219,Simulated price,Braselton,GA,,3.74
+2231,Demo station 2231,Simulated price,Richmond Heights,MO,,3.96
+2255,Demo station 2255,Simulated price,Perrysburg,OH,,3.49
+2267,Demo station 2267,Simulated price,Cross Plains,TN,,3.12
+2283,Demo station 2283,Simulated price,Bartow,FL,,4.11
+2310,Demo station 2310,Simulated price,Lookout Mountain,TN,,3.26
+2311,Demo station 2311,Simulated price,Christiana,TN,,3.24
+2336,Demo station 2336,Simulated price,Fort Chiswell,VA,,3.30
+2602,Demo station 2602,Simulated price,Franklin,OH,,3.80
+2635,Demo station 2635,Simulated price,Donald,OR,,3.55
+2761,Demo station 2761,Simulated price,Hanover,KS,,3.49
+2772,Demo station 2772,Simulated price,Fremont,IN,,3.94
+2811,Demo station 2811,Simulated price,Weedsport,NY,,3.59
+2817,Demo station 2817,Simulated price,Napavine,WA,,3.25
+2848,Demo station 2848,Simulated price,Arlington,AZ,,3.16
+2851,Demo station 2851,Simulated price,Fortuna Foothills,AZ,,3.56
+2862,Demo station 2862,Simulated price,Richmond,LA,,3.06
+2864,Demo station 2864,Simulated price,Neosho,MO,,3.73
+2875,Demo station 2875,Simulated price,Pueblo,CO,,3.89
+2883,Demo station 2883,Simulated price,Marion Oaks,FL,,4.05
+2897,Demo station 2897,Simulated price,Lyman,WY,,3.64
+2910,Demo station 2910,Simulated price,Fargo,ND,,3.43
+2913,Demo station 2913,Simulated price,Dandridge,TN,,3.47
+2922,Demo station 2922,Simulated price,Albuquerque,NM,,4.13
+2923,Demo station 2923,Simulated price,Ruther Glen,VA,,3.02
+2937,Demo station 2937,Simulated price,Walton,KY,,3.06
+2956,Demo station 2956,Simulated price,Paw Creek,NC,,3.00
+2982,Demo station 2982,Simulated price,Knoxville,AL,,4.05
+3003,Demo station 3003,Simulated price,Delta,LA,,3.48
+3086,Demo station 3086,Simulated price,Madison Heights,VA,,3.56
+3118,Demo station 3118,Simulated price,Champlain,NY,,3.80
+3138,Demo station 3138,Simulated price,Redlands,CO,,3.83
+3163,Demo station 3163,Simulated price,Catoosa,OK,,3.21
+3164,Demo station 3164,Simulated price,Oakhurst,OK,,3.35
+3165,Demo station 3165,Simulated price,Tonkawa,OK,,3.84
+3176,Demo station 3176,Simulated price,Milford,IN,,3.64
+3215,Demo station 3215,Simulated price,Polk City,FL,,4.01
+3226,Demo station 3226,Simulated price,Skyline View,PA,,3.75
+3264,Demo station 3264,Simulated price,Heth,AR,,3.87
+3284,Demo station 3284,Simulated price,Lamar,MO,,3.01
+3432,Demo station 3432,Simulated price,Remington,IN,,3.41
+3493,Demo station 3493,Simulated price,Cartersville,GA,,3.87
+3593,Demo station 3593,Simulated price,Parowan,UT,,2.90
+3608,Demo station 3608,Simulated price,Tuscola,IL,,3.93
+3614,Demo station 3614,Simulated price,Roseland,IN,,3.89
+3619,Demo station 3619,Simulated price,Centerpoint,IN,,3.53
+3620,Demo station 3620,Simulated price,Port William,OH,,2.99
+3688,Demo station 3688,Simulated price,New Baltimore,MI,,3.55
+3707,Demo station 3707,Simulated price,Albert Lea,MN,,3.26
+3718,Demo station 3718,Simulated price,Chamberlain,SD,,3.16
+3728,Demo station 3728,Simulated price,Rensselaer,NY,,4.04
+3759,Demo station 3759,Simulated price,Diaz,AR,,3.47
+3774,Demo station 3774,Simulated price,Burlington,CO,,3.55
+3783,Demo station 3783,Simulated price,Twin Lakes,CO,,3.85
+3889,Demo station 3889,Simulated price,Manasota,FL,,3.58
+3964,Demo station 3964,Simulated price,Mattawan,MI,,3.16
+3973,Demo station 3973,Simulated price,Edmond,OK,,3.60
+3974,Demo station 3974,Simulated price,Elk City,OK,,3.11
+3979,Demo station 3979,Simulated price,Gary,IN,,4.04
+4025,Demo station 4025,Simulated price,Northlake,SC,,3.85
+4035,Demo station 4035,Simulated price,Russellville,AR,,3.19
+4063,Demo station 4063,Simulated price,Rawls Springs,MS,,4.11
+4080,Demo station 4080,Simulated price,Kendall West,FL,,2.95
+4115,Demo station 4115,Simulated price,Doraville,GA,,3.90
+4179,Demo station 4179,Simulated price,Port Wentworth,GA,,2.96
+4187,Demo station 4187,Simulated price,Resaca,GA,,3.35
+4204,Demo station 4204,Simulated price,Rising Fawn,GA,,3.47
+4211,Demo station 4211,Simulated price,Nipton,CA,,3.36
+4222,Demo station 4222,Simulated price,Pleasant View,TN,,3.27
+4223,Demo station 4223,Simulated price,Corfu,NY,,2.99
+4239,Demo station 4239,Simulated price,Winchester,KY,,2.91
+4241,Demo station 4241,Simulated price,Atlanta,GA,,2.90
+4332,Demo station 4332,Simulated price,Gilman,IL,,3.11
+4349,Demo station 4349,Simulated price,Elk Run Heights,IA,,3.49
+4373,Demo station 4373,Simulated price,Truro,IA,,4.10
+4395,Demo station 4395,Simulated price,Miner,MO,,3.93
+4417,Demo station 4417,Simulated price,Moriarty,NM,,4.13
+4419,Demo station 4419,Simulated price,Bethany,MO,,3.75
+4427,Demo station 4427,Simulated price,Stuart,IA,,3.37
+4431,Demo station 4431,Simulated price,Toledo,IA,,3.41
+4445,Demo station 4445,Simulated price,Rogers,MN,,3.79
+4446,Demo station 4446,Simulated price,Amarillo,TX,,3.30
+4458,Demo station 4458,Simulated price,Williamsburg,IA,,3.94
+4463,Demo station 4463,Simulated price,Lindale,TX,,3.15
+4544,Demo station 4544,Simulated price,Norfolk,VA,,3.88
+4563,Demo station 4563,Simulated price,Bloomington,IL,,3.41
+4574,Demo station 4574,Simulated price,Lake of the Woods,IL,,3.25
+4620,Demo station 4620,Simulated price,Oxford,FL,,3.57
+4622,Demo station 4622,Simulated price,East Lexington,VA,,3.13
+4637,Demo station 4637,Simulated price,Lincoln,IL,,3.39
+4742,Demo station 4742,Simulated price,Beach,ND,,3.73
+4818,Demo station 4818,Simulated price,Mountain Home,ID,,3.58
+4827,Demo station 4827,Simulated price,Beaumont,TX,,3.77
+4856,Demo station 4856,Simulated price,Three Forks,MT,,3.47
+4860,Demo station 4860,Simulated price,Woodhull,IL,,3.18
+4885,Demo station 4885,Simulated price,Greenville,IL,,3.14
+4887,Demo station 4887,Simulated price,Wauseon,OH,,4.03
+4910,Demo station 4910,Simulated price,Green River,UT,,2.94
+4918,Demo station 4918,Simulated price,Mascot,TN,,3.93
+4921,Demo station 4921,Simulated price,North Corbin,KY,,3.93
+4927,Demo station 4927,Simulated price,Clanton,AL,,3.01
+4983,Demo station 4983,Simulated price,Wilson,WI,,4.12
+5044,Demo station 5044,Simulated price,Mount Vernon,MO,,4.01
+5111,Demo station 5111,Simulated price,Rawls Springs,MS,,3.79
+5117,Demo station 5117,Simulated price,Whitestown,IN,,4.11
+5128,Demo station 5128,Simulated price,Williamsburg,IA,,3.10
+5165,Demo station 5165,Simulated price,Franklin,KY,,2.97
+5167,Demo station 5167,Simulated price,Merrillville,IN,,3.06
+5183,Demo station 5183,Simulated price,Kenly,NC,,3.49
+5227,Demo station 5227,Simulated price,Dunn,NC,,3.51
+5230,Demo station 5230,Simulated price,Atalissa,IA,,3.86
+5236,Demo station 5236,Simulated price,Elk Mills,MD,,3.23
+5254,Demo station 5254,Simulated price,Candler,NC,,3.20
+5255,Demo station 5255,Simulated price,Olathe,KS,,2.92
+5282,Demo station 5282,Simulated price,Pratt,KS,,3.59
+5299,Demo station 5299,Simulated price,Franklin,KY,,3.12
+5302,Demo station 5302,Simulated price,Daleville,VA,,3.06
+5306,Demo station 5306,Simulated price,North Lima,OH,,3.77
+5310,Demo station 5310,Simulated price,Webster,MN,,3.22
+5341,Demo station 5341,Simulated price,Le Mars,IA,,3.01
+5389,Demo station 5389,Simulated price,Marriott-Slaterville,UT,,3.44
+5399,Demo station 5399,Simulated price,Fort Chiswell,VA,,3.24
+5407,Demo station 5407,Simulated price,Concordia,KS,,3.40
+5419,Demo station 5419,Simulated price,Kingman,AZ,,3.40
+5446,Demo station 5446,Simulated price,Greenwood,LA,,3.05
+5464,Demo station 5464,Simulated price,Glendale,KY,,3.19
+5474,Demo station 5474,Simulated price,Cocoa West,FL,,3.67
+5477,Demo station 5477,Simulated price,Halsey,OR,,2.93
+5522,Demo station 5522,Simulated price,Marston,MO,,3.43
+5523,Demo station 5523,Simulated price,Limon,CO,,3.11
+5529,Demo station 5529,Simulated price,Lowgap,NC,,3.21
+5537,Demo station 5537,Simulated price,Mount Vernon,IL,,3.37
+5569,Demo station 5569,Simulated price,Norwood,MO,,3.40
+5579,Demo station 5579,Simulated price,Columbus,NE,,3.36
+5592,Demo station 5592,Simulated price,State Park,SC,,3.76
+5601,Demo station 5601,Simulated price,Reidland,KY,,3.42
+5613,Demo station 5613,Simulated price,Union Gap,WA,,3.95
+5651,Demo station 5651,Simulated price,Waddy,KY,,3.44
+5667,Demo station 5667,Simulated price,Lake Junaluska,NC,,3.92
+5669,Demo station 5669,Simulated price,Dakota,MN,,3.48
+5691,Demo station 5691,Simulated price,Benton Heights,MI,,3.18
+5718,Demo station 5718,Simulated price,Dalhart,TX,,3.05
+5739,Demo station 5739,Simulated price,Detroit Beach,MI,,3.47
+5751,Demo station 5751,Simulated price,Lake Park,GA,,4.01
+5780,Demo station 5780,Simulated price,Linwood,NC,,3.87
+5821,Demo station 5821,Simulated price,Donald,OR,,2.95
+5842,Demo station 5842,Simulated price,Monee,IL,,3.44
+5860,Demo station 5860,Simulated price,Faribault,MN,,3.84
+5909,Demo station 5909,Simulated price,Saint Charles,MN,,3.33
+5946,Demo station 5946,Simulated price,Blackhawk,SD,,2.99
+5971,Demo station 5971,Simulated price,Perry,FL,,3.16
+5999,Demo station 5999,Simulated price,Caddo Valley,AR,,2.91
+6009,Demo station 6009,Simulated price,Chillicothe,MO,,3.07
+6018,Demo station 6018,Simulated price,Bloomington,IL,,3.97
+6047,Demo station 6047,Simulated price,Eolia,MO,,3.85
+6051,Demo station 6051,Simulated price,Firestone,CO,,3.27
+6057,Demo station 6057,Simulated price,Salina,KS,,3.80
+6083,Demo station 6083,Simulated price,Holt,MO,,4.13
+6087,Demo station 6087,Simulated price,Fulton,MO,,3.89
+6093,Demo station 6093,Simulated price,Elm Creek,NE,,3.04
+6106,Demo station 6106,Simulated price,Huntington,OR,,4.15
+6172,Demo station 6172,Simulated price,Portland,MI,,3.15
+6200,Demo station 6200,Simulated price,Harrisville,PA,,3.66
+6218,Demo station 6218,Simulated price,Mentmore,NM,,3.13
+6222,Demo station 6222,Simulated price,Platte City,MO,,3.78
+6229,Demo station 6229,Simulated price,South Vienna,OH,,3.46
+6252,Demo station 6252,Simulated price,Lemoyne,OH,,4.08
+6293,Demo station 6293,Simulated price,Milan,NM,,3.13
+6305,Demo station 6305,Simulated price,Fredericksburg,VA,,3.13
+6351,Demo station 6351,Simulated price,Ehrenberg,AZ,,3.38
+6356,Demo station 6356,Simulated price,Batesville,MS,,2.97
+6374,Demo station 6374,Simulated price,Hampshire,IL,,2.95
+6393,Demo station 6393,Simulated price,Leavenworth,IN,,2.97
+6401,Demo station 6401,Simulated price,West Gulfport,MS,,3.16
+6448,Demo station 6448,Simulated price,Laurel,MS,,3.20
+6480,Demo station 6480,Simulated price,Island City,OR,,3.72
+6547,Demo station 6547,Simulated price,Gillette,WY,,4.00
+6562,Demo station 6562,Simulated price,Faucett,MO,,3.99
+6563,Demo station 6563,Simulated price,Gainesville,TX,,3.79
+6565,Demo station 6565,Simulated price,Afton,TN,,3.67
+6632,Demo station 6632,Simulated price,Richmond Hill,GA,,3.89
+6633,Demo station 6633,Simulated price,Baker City,OR,,3.92
+6646,Demo station 6646,Simulated price,Rensselaer,IN,,3.07
+6655,Demo station 6655,Simulated price,Elk Mills,MD,,3.05
+6661,Demo station 6661,Simulated price,Franklin,TN,,3.27
+6693,Demo station 6693,Simulated price,Fremont,NE,,3.05
+6716,Demo station 6716,Simulated price,West Fargo,ND,,3.40
+6742,Demo station 6742,Simulated price,Clearwater,MN,,3.46
+6745,Demo station 6745,Simulated price,Grosse Tete,LA,,2.98
+6944,Demo station 6944,Simulated price,Umatilla,OR,,3.09
+6971,Demo station 6971,Simulated price,Richfield,WI,,4.08
+6981,Demo station 6981,Simulated price,Belmont,WI,,3.04
+6984,Demo station 6984,Simulated price,Teays Valley,WV,,4.10
+6986,Demo station 6986,Simulated price,Fife,WA,,3.64
+6992,Demo station 6992,Simulated price,Tumwater,WA,,3.32
+6994,Demo station 6994,Simulated price,Millwood,WA,,3.84
+7003,Demo station 7003,Simulated price,Ashland,VA,,3.14
+7005,Demo station 7005,Simulated price,Raphine,VA,,2.99
+7007,Demo station 7007,Simulated price,Coralville,IA,,3.43
+7016,Demo station 7016,Simulated price,Stansbury park,UT,,3.48
+7018,Demo station 7018,Simulated price,South Salt Lake,UT,,3.06
+7023,Demo station 7023,Simulated price,Amarillo,TX,,4.12
+7045,Demo station 7045,Simulated price,Farmington,NM,,3.56
+7051,Demo station 7051,Simulated price,Snyder,TX,,3.31
+7087,Demo station 7087,Simulated price,Murdo,SD,,3.34
+7092,Demo station 7092,Simulated price,Meadow View Addition,SD,,3.38
+7106,Demo station 7106,Simulated price,Emlenton,PA,,3.49
+7116,Demo station 7116,Simulated price,Orviston,PA,,3.25
+7129,Demo station 7129,Simulated price,Brookville,PA,,3.95
+7131,Demo station 7131,Simulated price,Breezewood,PA,,3.50
+7136,Demo station 7136,Simulated price,Lamar,PA,,3.27
+7169,Demo station 7169,Simulated price,Mineral Ridge,OH,,3.68
+7173,Demo station 7173,Simulated price,Apalachin,NY,,3.42
+7179,Demo station 7179,Simulated price,Cheektowaga,NY,,4.00
+7180,Demo station 7180,Simulated price,Millersport,OH,,3.81
+7183,Demo station 7183,Simulated price,Kingsville,OH,,3.23
+7190,Demo station 7190,Simulated price,Tower City,ND,,4.03
+7198,Demo station 7198,Simulated price,Faith,NC,,3.33
+7234,Demo station 7234,Simulated price,Bloomsbury,NJ,,3.46
+7240,Demo station 7240,Simulated price,Pittstown,NJ,,3.70
+7263,Demo station 7263,Simulated price,Big Springs,NE,,3.30
+7282,Demo station 7282,Simulated price,West Glens Falls,NY,,3.37
+7285,Demo station 7285,Simulated price,Salamanca,NY,,3.49
+7286,Demo station 7286,Simulated price,Wye,MT,,3.59
+7289,Demo station 7289,Simulated price,Strafford,MO,,3.81
+7293,Demo station 7293,Simulated price,Matthews,MO,,3.72
+7314,Demo station 7314,Simulated price,Marion,MS,,3.68
+7332,Demo station 7332,Simulated price,Woodhaven,MI,,3.75
+7344,Demo station 7344,Simulated price,South Peabody,MA,,4.11
+7371,Demo station 7371,Simulated price,Sonora,KY,,3.50
+7387,Demo station 7387,Simulated price,Oakley,KS,,3.51
+7403,Demo station 7403,Simulated price,North Baltimore,OH,,3.41
+7406,Demo station 7406,Simulated price,Sergeant Bluff,IA,,3.65
+7457,Demo station 7457,Simulated price,Effingham,IL,,3.81
+7459,Demo station 7459,Simulated price,Morris,IL,,3.99
+7466,Demo station 7466,Simulated price,Marion,IL,,3.30
+7469,Demo station 7469,Simulated price,National Stock Yards,IL,,4.07
+7471,Demo station 7471,Simulated price,McLean,IL,,3.30
+7495,Demo station 7495,Simulated price,Forest Park,GA,,3.56
+7545,Demo station 7545,Simulated price,Milford,CT,,3.65
+7552,Demo station 7552,Simulated price,Applewood,CO,,3.67
+7625,Demo station 7625,Simulated price,Clinton,OK,,3.11
+7635,Demo station 7635,Simulated price,Montgomery,AL,,3.09
+7636,Demo station 7636,Simulated price,Holt,AL,,3.89
+7655,Demo station 7655,Simulated price,Erick,OK,,3.81
+7705,Demo station 7705,Simulated price,New Kingman-Butler,AZ,,3.39
+7719,Demo station 7719,Simulated price,Jonesburg,MO,,3.80
+7722,Demo station 7722,Simulated price,York,NE,,3.51
+7724,Demo station 7724,Simulated price,Bradner,OH,,4.15
+7733,Demo station 7733,Simulated price,Amarillo,TX,,4.08
+7746,Demo station 7746,Simulated price,Tulia,TX,,3.71
+7792,Demo station 7792,Simulated price,Jenkinsburg,GA,,3.51
+7798,Demo station 7798,Simulated price,Kingsland,GA,,3.92
+7825,Demo station 7825,Simulated price,Brooks,KY,,3.47
+7838,Demo station 7838,Simulated price,Inver Grove Heights,MN,,3.69
+7873,Demo station 7873,Simulated price,Carlin,NV,,3.63
+7886,Demo station 7886,Simulated price,New Paris,OH,,4.05
+7946,Demo station 7946,Simulated price,Beloit,WI,,3.46
+8927,Demo station 8927,Simulated price,Prague,OK,,3.65
+8961,Demo station 8961,Simulated price,Pecos,TX,,2.97
+8987,Demo station 8987,Simulated price,Webbers Falls,OK,,3.10
+9382,Demo station 9382,Simulated price,West Manchester,OH,,4.12
+9383,Demo station 9383,Simulated price,Millersport,OH,,3.37
+9403,Demo station 9403,Simulated price,Bloomsbury,NJ,,3.39
+9451,Demo station 9451,Simulated price,Melvern,KS,,3.46
+9468,Demo station 9468,Simulated price,Lake Station,IN,,3.46
+9513,Demo station 9513,Simulated price,Murphys Estates,SC,,4.03
+9542,Demo station 9542,Simulated price,Seven Oaks,SC,,4.00
+9618,Demo station 9618,Simulated price,Anna,TX,,3.49
+9668,Demo station 9668,Simulated price,Plankinton,SD,,3.48
+9703,Demo station 9703,Simulated price,Austinburg,OH,,3.07
+9712,Demo station 9712,Simulated price,Whitsett,NC,,3.43
+9821,Demo station 9821,Simulated price,La Vergne,TN,,3.82
+9862,Demo station 9862,Simulated price,Griffith,IN,,4.03
+9941,Demo station 9941,Simulated price,Eloy,AZ,,3.96
+9945,Demo station 9945,Simulated price,Opelika,AL,,3.22
+9995,Demo station 9995,Simulated price,Clive,IA,,4.01
+10015,Demo station 10015,Simulated price,Nashville,TN,,3.52
+10030,Demo station 10030,Simulated price,Bastian,VA,,3.14
+10053,Demo station 10053,Simulated price,Mendota,IL,,4.05
+10057,Demo station 10057,Simulated price,Homecroft,IN,,3.71
+10058,Demo station 10058,Simulated price,Abbeville,AL,,3.09
+10077,Demo station 10077,Simulated price,West Memphis,AR,,4.07
+10122,Demo station 10122,Simulated price,Gary,IN,,4.03
+10126,Demo station 10126,Simulated price,Memphis,IN,,3.61
+10144,Demo station 10144,Simulated price,Brookport,IL,,3.56
+10146,Demo station 10146,Simulated price,Williamsburg,KY,,4.12
+20012,Demo station 20012,Simulated price,Gretna,NE,,3.78
+20019,Demo station 20019,Simulated price,Linwood,PA,,4.05
+20027,Demo station 20027,Simulated price,Tucumcari,NM,,3.45
+20031,Demo station 20031,Simulated price,Winnemucca,NV,,3.86
+20049,Demo station 20049,Simulated price,Fort Sill,OK,,3.81
+20050,Demo station 20050,Simulated price,Goldsby,OK,,3.03
+20062,Demo station 20062,Simulated price,Sybertsville,PA,,3.83
+20066,Demo station 20066,Simulated price,North East,PA,,2.91
+20086,Demo station 20086,Simulated price,Krum,TX,,3.67
+20105,Demo station 20105,Simulated price,Mount Vernon,TX,,3.80
+20109,Demo station 20109,Simulated price,China Grove,TX,,3.66
+20118,Demo station 20118,Simulated price,Black River Falls,WI,,4.13
+52067,Demo station 52067,Simulated price,Vinings,GA,,3.20
+52088,Demo station 52088,Simulated price,Mayfield,KY,,3.46
+52090,Demo station 52090,Simulated price,Provencal,LA,,4.04
+52143,Demo station 52143,Simulated price,Dalton,GA,,3.60
+52145,Demo station 52145,Simulated price,Homecroft,IN,,3.70
+52150,Demo station 52150,Simulated price,Wesleyville,PA,,3.91
+52153,Demo station 52153,Simulated price,Russell,IL,,3.05
+52155,Demo station 52155,Simulated price,Marion,CT,,3.95
+52163,Demo station 52163,Simulated price,Cassville,GA,,3.27
+52212,Demo station 52212,Simulated price,Rawlins,WY,,4.09
+52222,Demo station 52222,Simulated price,Orangefield,TX,,3.83
+52230,Demo station 52230,Simulated price,Marriott-Slaterville,UT,,3.53
+52235,Demo station 52235,Simulated price,Laramie,WY,,3.22
+52236,Demo station 52236,Simulated price,Central Heights-Midland City,AZ,,2.91
+52239,Demo station 52239,Simulated price,Unionville,GA,,3.86
+52307,Demo station 52307,Simulated price,Saint James,MN,,3.77
+52313,Demo station 52313,Simulated price,Beechwood,MS,,3.66
+52335,Demo station 52335,Simulated price,Prince George,VA,,2.91
+52340,Demo station 52340,Simulated price,Foot of Ten,PA,,3.61
+52348,Demo station 52348,Simulated price,Detroit,MI,,3.91
+52363,Demo station 52363,Simulated price,Cedar Springs,MI,,3.54
+52364,Demo station 52364,Simulated price,Rayville,LA,,3.50
+52385,Demo station 52385,Simulated price,Galena,OH,,3.56
+52388,Demo station 52388,Simulated price,Blacksburg,SC,,2.93
+52400,Demo station 52400,Simulated price,Caledonia,WI,,3.19
+52401,Demo station 52401,Simulated price,Morrilton,AR,,3.03
+52402,Demo station 52402,Simulated price,Greenwood,LA,,3.91
+52405,Demo station 52405,Simulated price,Eldridge,IA,,3.93
+52411,Demo station 52411,Simulated price,Salt Lake City,UT,,3.40
+52413,Demo station 52413,Simulated price,Van Buren,OH,,3.02
+52421,Demo station 52421,Simulated price,Falls Creek,PA,,3.50
+52422,Demo station 52422,Simulated price,Menomonie,WI,,4.13
+52423,Demo station 52423,Simulated price,Ramsay,MT,,4.10
+52427,Demo station 52427,Simulated price,Fernley,NV,,3.68
+52428,Demo station 52428,Simulated price,Pineridge,SC,,3.46
+52430,Demo station 52430,Simulated price,Ringgold,GA,,3.78
+52441,Demo station 52441,Simulated price,Kenly,NC,,3.93
+52450,Demo station 52450,Simulated price,Red Oak,TX,,3.13
+52454,Demo station 52454,Simulated price,Cambridge,OH,,3.78
+52455,Demo station 52455,Simulated price,Ardmore,OK,,3.40
+52458,Demo station 52458,Simulated price,McAlmont,AR,,4.04
+52463,Demo station 52463,Simulated price,Sunrise Manor,NV,,3.58
+52465,Demo station 52465,Simulated price,Russellville,AR,,3.92
+52466,Demo station 52466,Simulated price,North East,MD,,3.94
+52467,Demo station 52467,Simulated price,Forest Acres,SC,,3.09
+52469,Demo station 52469,Simulated price,Wichita Falls,TX,,3.89
+52470,Demo station 52470,Simulated price,Des Moines,IA,,3.49
+52471,Demo station 52471,Simulated price,Beaverdam,OH,,3.84
+52472,Demo station 52472,Simulated price,New Kingstown,PA,,3.86
+52473,Demo station 52473,Simulated price,Nephi,UT,,3.49
+52474,Demo station 52474,Simulated price,Brownlee Park,MI,,3.40
+52477,Demo station 52477,Simulated price,West Fargo,ND,,3.74
+52478,Demo station 52478,Simulated price,Grayson,KY,,3.46
+52479,Demo station 52479,Simulated price,Carnesville,GA,,3.10
+52480,Demo station 52480,Simulated price,Atoka,OK,,3.58
+52483,Demo station 52483,Simulated price,Salina,KS,,3.91
+52484,Demo station 52484,Simulated price,Guernsey,IA,,3.74
+52512,Demo station 52512,Simulated price,Ranger,TX,,3.26
+52513,Demo station 52513,Simulated price,Pearl,MS,,4.15
+52516,Demo station 52516,Simulated price,Winslow,AZ,,3.24
+52520,Demo station 52520,Simulated price,South Waverly,PA,,4.15
+52528,Demo station 52528,Simulated price,Oak Grove,MO,,3.97
+52531,Demo station 52531,Simulated price,Sugar Creek,MO,,3.02
+52539,Demo station 52539,Simulated price,Gresham Park,GA,,3.78
+52542,Demo station 52542,Simulated price,San Antonio,FL,,3.20
+52550,Demo station 52550,Simulated price,Murfreesboro,TN,,3.98
+52551,Demo station 52551,Simulated price,Marianna,FL,,3.37
+52553,Demo station 52553,Simulated price,Albuquerque,NM,,3.36
+52563,Demo station 52563,Simulated price,Lake Park,GA,,3.78
+52565,Demo station 52565,Simulated price,Ranchos Penitas West Colonia,TX,,3.84
+52575,Demo station 52575,Simulated price,Saint George,UT,,3.84
+52577,Demo station 52577,Simulated price,Council Bluffs,IA,,3.25
+52580,Demo station 52580,Simulated price,Brunswick,GA,,3.98
+52582,Demo station 52582,Simulated price,Yankton,SD,,3.17
+52587,Demo station 52587,Simulated price,Galeville,NY,,3.90
+52597,Demo station 52597,Simulated price,Carlisle,PA,,2.98
+52601,Demo station 52601,Simulated price,McAlmont,AR,,3.66
+52603,Demo station 52603,Simulated price,Carrington,ND,,3.43
+52605,Demo station 52605,Simulated price,Monee,IL,,4.06
+52607,Demo station 52607,Simulated price,Burns,TN,,3.27
+52610,Demo station 52610,Simulated price,Harborcreek,PA,,3.61
+52612,Demo station 52612,Simulated price,Hereford,TX,,3.74
+52624,Demo station 52624,Simulated price,Stanfield,OR,,3.58
+52626,Demo station 52626,Simulated price,Dock Junction,GA,,3.32
+52629,Demo station 52629,Simulated price,Ellensburg,WA,,2.91
+52630,Demo station 52630,Simulated price,Hayesville,OR,,3.12
+52633,Demo station 52633,Simulated price,Woodlawn,NC,,3.55
+52636,Demo station 52636,Simulated price,Haubstadt,IN,,3.95
+52641,Demo station 52641,Simulated price,Port Wentworth,GA,,3.04
+52642,Demo station 52642,Simulated price,Clinton,SC,,3.52
+52646,Demo station 52646,Simulated price,Aurora,CO,,3.44
+52647,Demo station 52647,Simulated price,Kirkersville,OH,,3.73
+52648,Demo station 52648,Simulated price,Ballinger,TX,,3.85
+52658,Demo station 52658,Simulated price,Okemah,OK,,3.22
+52659,Demo station 52659,Simulated price,Lordsburg,NM,,3.56
+52661,Demo station 52661,Simulated price,Everman,TX,,3.42
+52663,Demo station 52663,Simulated price,Livingston,AL,,3.53
+52674,Demo station 52674,Simulated price,Tye,TX,,3.98
+52675,Demo station 52675,Simulated price,Miles City,MT,,3.49
+52679,Demo station 52679,Simulated price,Bordentown,NJ,,4.11
+52680,Demo station 52680,Simulated price,Saint Johns,FL,,3.44
+52683,Demo station 52683,Simulated price,Tontitown,AR,,3.85
+52685,Demo station 52685,Simulated price,Palestine,AR,,3.06
+52686,Demo station 52686,Simulated price,Joseph City,AZ,,4.12
+52690,Demo station 52690,Simulated price,Fort Pierce South,FL,,3.92
+52691,Demo station 52691,Simulated price,Tallapoosa,GA,,3.57
+52692,Demo station 52692,Simulated price,Troy,IL,,3.54
+52697,Demo station 52697,Simulated price,Springville,UT,,3.06
+60191,Demo station 60191,Simulated price,Tonopah,AZ,,3.04
+60245,Demo station 60245,Simulated price,Bliss,ID,,3.41
+60313,Demo station 60313,Simulated price,White Marsh,MD,,3.90
+60328,Demo station 60328,Simulated price,Flint,MI,,3.10
+60347,Demo station 60347,Simulated price,Albert Lea,MN,,3.57
+60374,Demo station 60374,Simulated price,Collins,MO,,3.55
+60383,Demo station 60383,Simulated price,New Florence,MO,,3.86
+60460,Demo station 60460,Simulated price,Coshocton,OH,,3.66
+60473,Demo station 60473,Simulated price,Wooster,OH,,3.24
+60513,Demo station 60513,Simulated price,Georgetown,SC,,3.68
+60538,Demo station 60538,Simulated price,Bryan,TX,,3.78
+60539,Demo station 60539,Simulated price,Buna,TX,,3.56
+60635,Demo station 60635,Simulated price,Gassville,AR,,2.91
+60650,Demo station 60650,Simulated price,Gila Bend,AZ,,3.66
+60779,Demo station 60779,Simulated price,Eatonton,GA,,3.36
+60787,Demo station 60787,Simulated price,Lithia Springs,GA,,3.55
+60791,Demo station 60791,Simulated price,Macon,GA,,3.73
+60817,Demo station 60817,Simulated price,Waverly,IA,,3.18
+60833,Demo station 60833,Simulated price,Carol Stream,IL,,2.91
+60834,Demo station 60834,Simulated price,Bridgeview,IL,,3.66
+60902,Demo station 60902,Simulated price,Roseland,IN,,3.89
+60926,Demo station 60926,Simulated price,Oberlin,KS,,4.03
+61028,Demo station 61028,Simulated price,University Center,MI,,2.99
+61042,Demo station 61042,Simulated price,Plainwell,MI,,3.44
+61057,Demo station 61057,Simulated price,Gladstone,MI,,3.68
+61099,Demo station 61099,Simulated price,Bloomsdale,MO,,3.67
+61111,Demo station 61111,Simulated price,Lathrop,MO,,4.13
+61115,Demo station 61115,Simulated price,Moberly,MO,,3.62
+61168,Demo station 61168,Simulated price,Walnut,MS,,3.12
+61193,Demo station 61193,Simulated price,Findlay,OH,,4.15
+61292,Demo station 61292,Simulated price,Bayonne,NJ,,3.51
+61301,Demo station 61301,Simulated price,Brookfield,NJ,,3.95
+61312,Demo station 61312,Simulated price,Flemington,NJ,,2.97
+61339,Demo station 61339,Simulated price,Upper Pohatcong,NJ,,3.99
+61357,Demo station 61357,Simulated price,Alamogordo,NM,,3.77
+61492,Demo station 61492,Simulated price,Springer,OK,,4.00
+61567,Demo station 61567,Simulated price,West View,PA,,3.21
+61571,Demo station 61571,Simulated price,Fountain Hill,PA,,3.18
+61594,Demo station 61594,Simulated price,Gantt,SC,,3.22
+61597,Demo station 61597,Simulated price,Greer,SC,,3.25
+61642,Demo station 61642,Simulated price,Kearney,MO,,3.58
+61646,Demo station 61646,Simulated price,Braden,TN,,3.87
+61656,Demo station 61656,Simulated price,Union City,TN,,3.72
+61730,Demo station 61730,Simulated price,Midland,TX,,3.69
+61819,Demo station 61819,Simulated price,Kelso,WA,,4.07
+61849,Demo station 61849,Simulated price,Lake Mills,WI,,2.95
+61862,Demo station 61862,Simulated price,Redgranite,WI,,3.80
+61877,Demo station 61877,Simulated price,Whitewater,WI,,3.18
+61968,Demo station 61968,Simulated price,Ardmore,OK,,3.66
+62075,Demo station 62075,Simulated price,Dodge City,KS,,4.11
+62283,Demo station 62283,Simulated price,Hazlehurst,GA,,4.14
+62316,Demo station 62316,Simulated price,Delaware,IA,,3.10
+62560,Demo station 62560,Simulated price,Ionia,MI,,2.96
+62701,Demo station 62701,Simulated price,Grantsville,MD,,3.34
+62817,Demo station 62817,Simulated price,Charleston,TN,,3.66
+62824,Demo station 62824,Simulated price,Fernley,NV,,3.72
+62841,Demo station 62841,Simulated price,Blodgett Mills,NY,,3.64
+62844,Demo station 62844,Simulated price,Tully,NY,,3.26
+63018,Demo station 63018,Simulated price,Hanahan,SC,,3.05
+63246,Demo station 63246,Simulated price,Franksville,WI,,3.32
+63353,Demo station 63353,Simulated price,Le Roy,IL,,3.73
+63388,Demo station 63388,Simulated price,Sims,NC,,4.03
+63391,Demo station 63391,Simulated price,North Platte,NE,,3.62
+63409,Demo station 63409,Simulated price,Corfu,NY,,3.98
+63428,Demo station 63428,Simulated price,Checotah,OK,,3.65
+63455,Demo station 63455,Simulated price,Ridgeway,WV,,3.98
+63456,Demo station 63456,Simulated price,Matoaca,VA,,4.10
+63500,Demo station 63500,Simulated price,Bridgeport,MI,,4.04
+63501,Demo station 63501,Simulated price,Schlusser,PA,,4.14
+63506,Demo station 63506,Simulated price,Park Ridge,WI,,3.02
+63510,Demo station 63510,Simulated price,Latta,SC,,3.01
+63511,Demo station 63511,Simulated price,Saint George,SC,,3.74
+63512,Demo station 63512,Simulated price,Colfax,NC,,4.15
+63516,Demo station 63516,Simulated price,Mount Jackson,VA,,3.85
+63517,Demo station 63517,Simulated price,Lincoln,AL,,4.01
+63519,Demo station 63519,Simulated price,Nitro,WV,,3.29
+63522,Demo station 63522,Simulated price,Gladeville,TN,,3.48
+63523,Demo station 63523,Simulated price,Priceville,AL,,3.77
+63524,Demo station 63524,Simulated price,Cordele,GA,,3.95
+63533,Demo station 63533,Simulated price,Caldwell,ID,,3.15
+63540,Demo station 63540,Simulated price,Byron,GA,,3.68
+63545,Demo station 63545,Simulated price,Grover,NC,,3.57
+63563,Demo station 63563,Simulated price,Van Horn,TX,,4.08
+63564,Demo station 63564,Simulated price,Lincoln Village,OH,,3.27
+63565,Demo station 63565,Simulated price,Gila Bend,AZ,,3.44
+63570,Demo station 63570,Simulated price,Burbank,OH,,4.04
+63572,Demo station 63572,Simulated price,Golden Shores,AZ,,3.59
+63574,Demo station 63574,Simulated price,Ontario,OR,,3.89
+63577,Demo station 63577,Simulated price,Minooka,IL,,3.44
+63584,Demo station 63584,Simulated price,Temple,GA,,4.11
+63586,Demo station 63586,Simulated price,Chouteau,OK,,3.14
+63588,Demo station 63588,Simulated price,Franksville,WI,,3.67
+63595,Demo station 63595,Simulated price,Lima,OH,,3.26
+63597,Demo station 63597,Simulated price,Lordsburg,NM,,3.63
+63601,Demo station 63601,Simulated price,Weatherford,TX,,3.29
+63602,Demo station 63602,Simulated price,Santa Rosa,NM,,3.74
+63605,Demo station 63605,Simulated price,Waddy,KY,,3.51
+63608,Demo station 63608,Simulated price,Winnebago,IL,,3.66
+63613,Demo station 63613,Simulated price,Lordsburg,NM,,3.43
+63616,Demo station 63616,Simulated price,Whitmore Lake,MI,,3.93
+63619,Demo station 63619,Simulated price,Claiborne,LA,,3.86
+63627,Demo station 63627,Simulated price,New Albany,MS,,3.57
+63629,Demo station 63629,Simulated price,Osseo,WI,,3.24
+63630,Demo station 63630,Simulated price,Commerce City,CO,,3.41
+63635,Demo station 63635,Simulated price,Junction City,KS,,4.11
+63636,Demo station 63636,Simulated price,Rio Rico,AZ,,3.73
+63637,Demo station 63637,Simulated price,West Jefferson,OH,,3.49
+63641,Demo station 63641,Simulated price,Mango,FL,,4.09
+63649,Demo station 63649,Simulated price,Homerville,GA,,3.48
+63652,Demo station 63652,Simulated price,Urbana,IA,,3.55
+63653,Demo station 63653,Simulated price,Cokeville,WY,,2.93
+63661,Demo station 63661,Simulated price,Olive Branch,MS,,3.24
+63662,Demo station 63662,Simulated price,Byron,GA,,3.81
+63668,Demo station 63668,Simulated price,Saint Matthews,SC,,3.85
+63690,Demo station 63690,Simulated price,Prescott,AR,,2.99
+63704,Demo station 63704,Simulated price,Sharonville,OH,,3.99
+63715,Demo station 63715,Simulated price,North Salt Lake,UT,,3.56
+63718,Demo station 63718,Simulated price,Hillcrest,IL,,3.88
+63720,Demo station 63720,Simulated price,Tolleson,AZ,,4.05
+63724,Demo station 63724,Simulated price,Oakfield,TN,,3.48
+63725,Demo station 63725,Simulated price,Cassville,GA,,4.05
+63726,Demo station 63726,Simulated price,Catoosa,OK,,3.08
+63729,Demo station 63729,Simulated price,West Wendover,NV,,3.37
+63730,Demo station 63730,Simulated price,Caldwell,OH,,3.60
+63731,Demo station 63731,Simulated price,Iowa,LA,,3.43
+63734,Demo station 63734,Simulated price,Kinston,NC,,3.17
+63740,Demo station 63740,Simulated price,Blairs,VA,,3.73
+63741,Demo station 63741,Simulated price,Enon,VA,,3.37
+63743,Demo station 63743,Simulated price,Dupont,PA,,3.78
+63746,Demo station 63746,Simulated price,Gaffney,SC,,3.03
+63752,Demo station 63752,Simulated price,Girard,OH,,3.12
+63753,Demo station 63753,Simulated price,Resaca,GA,,2.99
+63755,Demo station 63755,Simulated price,Roland,OK,,3.07
+63756,Demo station 63756,Simulated price,Martinez,GA,,3.84
+63763,Demo station 63763,Simulated price,La Salle,IL,,3.83
+63764,Demo station 63764,Simulated price,Fairfield,TX,,3.60
+63766,Demo station 63766,Simulated price,Ottawa Lake,MI,,3.16
+63768,Demo station 63768,Simulated price,Higginsville,MO,,3.33
+63770,Demo station 63770,Simulated price,Austinburg,OH,,3.22
+63774,Demo station 63774,Simulated price,Wilson-Conococheague,MD,,3.08
+63775,Demo station 63775,Simulated price,Beloit,WI,,4.10
+63777,Demo station 63777,Simulated price,Medford,MN,,4.07
+63781,Demo station 63781,Simulated price,Logan Elm Village,OH,,3.70
+63787,Demo station 63787,Simulated price,D'Iberville,MS,,2.92
+63791,Demo station 63791,Simulated price,Hewitt,TX,,3.47
+63794,Demo station 63794,Simulated price,Sulphur Springs,TX,,3.74
+63799,Demo station 63799,Simulated price,Eufaula,OK,,3.80
+63800,Demo station 63800,Simulated price,Woodmont,CT,,3.95
+63812,Demo station 63812,Simulated price,Glendale,KY,,4.15
+63850,Demo station 63850,Simulated price,Bellemont,AZ,,2.94
+63856,Demo station 63856,Simulated price,Cordes Lakes,AZ,,3.01
+63876,Demo station 63876,Simulated price,Buenaventura Lakes,FL,,3.29
+63887,Demo station 63887,Simulated price,Adairsville,GA,,3.57
+63907,Demo station 63907,Simulated price,Pendergrass,GA,,3.59
+63909,Demo station 63909,Simulated price,Kingsland,GA,,3.70
+63925,Demo station 63925,Simulated price,Dasher,GA,,4.08
+63955,Demo station 63955,Simulated price,New Berlin,IL,,3.24
+63959,Demo station 63959,Simulated price,Warrenville,IL,,3.35
+63988,Demo station 63988,Simulated price,Fredonia,KS,,4.13
+64002,Demo station 64002,Simulated price,Lebanon Junction,KY,,3.28
+64016,Demo station 64016,Simulated price,Morgantown,KY,,3.44
+64040,Demo station 64040,Simulated price,Iowa,LA,,3.94
+64063,Demo station 64063,Simulated price,North Oxford,MA,,3.05
+64082,Demo station 64082,Simulated price,Lennon,MI,,3.70
+64092,Demo station 64092,Simulated price,Cottondale,AL,,3.19
+64112,Demo station 64112,Simulated price,Springfield,MO,,4.15
+64122,Demo station 64122,Simulated price,Tucumcari,NM,,3.12
+64124,Demo station 64124,Simulated price,Saint Augusta,MN,,2.99
+64126,Demo station 64126,Simulated price,Cohasset,MN,,3.11
+64155,Demo station 64155,Simulated price,Butner,NC,,4.03
+64156,Demo station 64156,Simulated price,Clayton,NC,,4.02
+64173,Demo station 64173,Simulated price,Lincoln,NE,,2.94
+64181,Demo station 64181,Simulated price,Elizabethport,NJ,,4.02
+64187,Demo station 64187,Simulated price,Las Vegas,NM,,3.63
+64215,Demo station 64215,Simulated price,Tatum,NM,,3.97
+64218,Demo station 64218,Simulated price,Duanesburg,NY,,3.33
+64229,Demo station 64229,Simulated price,Hebron,OH,,3.04
+64256,Demo station 64256,Simulated price,Roland,OK,,3.76
+64261,Demo station 64261,Simulated price,Okmulgee,OK,,3.31
+64274,Demo station 64274,Simulated price,Etters,PA,,4.06
+64285,Demo station 64285,Simulated price,Grover,NC,,3.87
+64287,Demo station 64287,Simulated price,Monetta,SC,,2.94
+64288,Demo station 64288,Simulated price,Bishopville,SC,,4.12
+64309,Demo station 64309,Simulated price,Pineridge,SC,,3.12
+64336,Demo station 64336,Simulated price,Oakdale,WI,,3.39
+64347,Demo station 64347,Simulated price,Danville,VA,,3.51
+64352,Demo station 64352,Simulated price,Fort Stockton,TX,,2.90
+64355,Demo station 64355,Simulated price,Hamilton,TX,,3.21
+64374,Demo station 64374,Simulated price,Iowa Park,TX,,3.81
+64408,Demo station 64408,Simulated price,Elmendorf,TX,,3.62
+64422,Demo station 64422,Simulated price,Rose City,TX,,3.70
+64435,Demo station 64435,Simulated price,Danville,VA,,2.95
+64436,Demo station 64436,Simulated price,Emporia,VA,,3.15
+64438,Demo station 64438,Simulated price,Riverdale,VA,,2.93
+64442,Demo station 64442,Simulated price,Ferndale,WA,,4.00
+64445,Demo station 64445,Simulated price,Arcadia,WI,,3.79
+64446,Demo station 64446,Simulated price,Beloit,WI,,3.30
+64447,Demo station 64447,Simulated price,Bonduel,WI,,2.94
+64451,Demo station 64451,Simulated price,New Church,VA,,3.39
+64463,Demo station 64463,Simulated price,Plover,WI,,3.57
+64478,Demo station 64478,Simulated price,Evanston,WY,,3.27
+64482,Demo station 64482,Simulated price,Canton,MS,,4.06
+64487,Demo station 64487,Simulated price,Effingham,IL,,3.67
+64494,Demo station 64494,Simulated price,Lincoln Park,MI,,3.12
+64495,Demo station 64495,Simulated price,Livonia,MI,,3.24
+64496,Demo station 64496,Simulated price,Taylor,MI,,3.28
+64498,Demo station 64498,Simulated price,Center Line,MI,,3.93
+64514,Demo station 64514,Simulated price,Anthony,TX,,3.96
+64517,Demo station 64517,Simulated price,Baldwin,WI,,4.03
+64520,Demo station 64520,Simulated price,Webster,IN,,4.01
+64521,Demo station 64521,Simulated price,Broken Bow,OK,,3.00
+64525,Demo station 64525,Simulated price,Mineral Ridge,OH,,3.70
+64526,Demo station 64526,Simulated price,Hurricane Mills,TN,,3.81
+64528,Demo station 64528,Simulated price,Light Oak,NC,,3.61
+64529,Demo station 64529,Simulated price,Amarillo,TX,,3.72
+64530,Demo station 64530,Simulated price,Madison,GA,,3.26
+64532,Demo station 64532,Simulated price,Jenkinsburg,GA,,3.10
+64537,Demo station 64537,Simulated price,Beverly Hills,TX,,3.71
+64538,Demo station 64538,Simulated price,Burns Harbor,IN,,4.03
+64569,Demo station 64569,Simulated price,Prichard,AL,,3.39
+64592,Demo station 64592,Simulated price,Clanton,AL,,3.27
+64600,Demo station 64600,Simulated price,Clarksville,AR,,3.20
+64617,Demo station 64617,Simulated price,Keiser,AR,,3.00
+64655,Demo station 64655,Simulated price,Sedalia,NC,,3.68
+64671,Demo station 64671,Simulated price,Black River Falls,WI,,2.94
+64672,Demo station 64672,Simulated price,Spiceland,IN,,2.93
+64679,Demo station 64679,Simulated price,Salem,AR,,3.80
+64681,Demo station 64681,Simulated price,Eloy,AZ,,2.99
+64682,Demo station 64682,Simulated price,Sayre,OK,,3.59
+64683,Demo station 64683,Simulated price,Mableton,GA,,3.64
+64687,Demo station 64687,Simulated price,Resaca,GA,,2.91
+64718,Demo station 64718,Simulated price,Thomasville,AL,,4.02
+64719,Demo station 64719,Simulated price,Huguley,AL,,3.48
+64721,Demo station 64721,Simulated price,Brinkley,AR,,3.80
+64755,Demo station 64755,Simulated price,Boonville,MO,,3.29
+64765,Demo station 64765,Simulated price,Sterling,CO,,3.85
+64831,Demo station 64831,Simulated price,Lumber City,GA,,3.63
+64840,Demo station 64840,Simulated price,Rockmart,GA,,4.06
+64842,Demo station 64842,Simulated price,Statesboro,GA,,3.37
+64850,Demo station 64850,Simulated price,Wadley,GA,,3.03
+64875,Demo station 64875,Simulated price,Pella,IA,,4.07
+64877,Demo station 64877,Simulated price,Riverside,IA,,3.67
+64881,Demo station 64881,Simulated price,Truesdale,IA,,2.91
+64883,Demo station 64883,Simulated price,Walnut,IA,,3.46
+64894,Demo station 64894,Simulated price,Bloomington,IL,,3.78
+64913,Demo station 64913,Simulated price,Macomb,IL,,3.98
+64920,Demo station 64920,Simulated price,Rochelle,IL,,3.88
+64939,Demo station 64939,Simulated price,Medaryville,IN,,3.72
+65023,Demo station 65023,Simulated price,Rayne,LA,,3.27
+65033,Demo station 65033,Simulated price,Beaverdam,OH,,3.26
+65037,Demo station 65037,Simulated price,Brownsville,LA,,2.99
+65048,Demo station 65048,Simulated price,Westminster,MA,,3.03
+65083,Demo station 65083,Simulated price,Woodhaven,MI,,3.10
+65142,Demo station 65142,Simulated price,Brooklyn Center,MN,,3.52
+65198,Demo station 65198,Simulated price,Florence,MS,,3.18
+65204,Demo station 65204,Simulated price,Mathiston,MS,,3.19
+65213,Demo station 65213,Simulated price,New Augusta,MS,,3.33
+65223,Demo station 65223,Simulated price,Water Valley,MS,,3.67
+65246,Demo station 65246,Simulated price,Lumberton,NC,,3.49
+65252,Demo station 65252,Simulated price,Oak City,NC,,3.12
+65273,Demo station 65273,Simulated price,Grand Forks,ND,,3.93
+65294,Demo station 65294,Simulated price,Wayne,NE,,3.89
+65319,Demo station 65319,Simulated price,Clementon,NJ,,4.10
+65320,Demo station 65320,Simulated price,Netcong,NJ,,4.05
+65361,Demo station 65361,Simulated price,San Felipe Pueblo,NM,,3.44
+65377,Demo station 65377,Simulated price,Glenmont,NY,,2.99
+65381,Demo station 65381,Simulated price,Farnham,NY,,4.07
+65392,Demo station 65392,Simulated price,Waterloo,NY,,2.98
+65395,Demo station 65395,Simulated price,Ashland,OH,,2.94
+65490,Demo station 65490,Simulated price,East Newnan,GA,,3.33
+65513,Demo station 65513,Simulated price,Bedford,PA,,3.38
+65518,Demo station 65518,Simulated price,Crescent,PA,,3.29
+65521,Demo station 65521,Simulated price,East Berlin,PA,,3.18
+65522,Demo station 65522,Simulated price,East Earl,PA,,3.95
+65532,Demo station 65532,Simulated price,Lamar,PA,,3.66
+65537,Demo station 65537,Simulated price,Mundys Corner,PA,,3.03
+65572,Demo station 65572,Simulated price,Aiken,SC,,3.53
+65573,Demo station 65573,Simulated price,Aynor,SC,,3.21
+65588,Demo station 65588,Simulated price,Johns Island,SC,,3.20
+65614,Demo station 65614,Simulated price,Wolsey,SD,,3.01
+65625,Demo station 65625,Simulated price,Fayetteville,TN,,3.30
+65639,Demo station 65639,Simulated price,Smyrna,TN,,2.99
+65641,Demo station 65641,Simulated price,Abilene,TX,,3.06
+65652,Demo station 65652,Simulated price,Benbrook,TX,,3.83
+65673,Demo station 65673,Simulated price,Las Quintas Fronterizas Colonia,TX,,3.01
+65686,Demo station 65686,Simulated price,Vernon,TX,,3.92
+65691,Demo station 65691,Simulated price,Gonzales,TX,,3.12
+65724,Demo station 65724,Simulated price,Odessa,TX,,3.40
+65755,Demo station 65755,Simulated price,Atkins,VA,,3.25
+65762,Demo station 65762,Simulated price,Shenandoah Shores,VA,,3.40
+65771,Demo station 65771,Simulated price,Brattleboro,VT,,3.59
+65793,Demo station 65793,Simulated price,Friendship,WI,,3.02
+65794,Demo station 65794,Simulated price,Bellevue,WI,,2.93
+65800,Demo station 65800,Simulated price,Kewaskum,WI,,4.09
+65804,Demo station 65804,Simulated price,Winchester,WI,,3.62
+65809,Demo station 65809,Simulated price,Necedah,WI,,3.82
+65818,Demo station 65818,Simulated price,West Salem,WI,,3.19
+65836,Demo station 65836,Simulated price,Haslet,TX,,3.42
+65837,Demo station 65837,Simulated price,Marengo,OH,,3.28
+65847,Demo station 65847,Simulated price,Champaign,IL,,3.49
+65857,Demo station 65857,Simulated price,Haughton,LA,,3.68
+65858,Demo station 65858,Simulated price,Trail Creek,IN,,3.68
+65859,Demo station 65859,Simulated price,Bristol,IN,,3.19
+65860,Demo station 65860,Simulated price,Rockwall,TX,,2.99
+65863,Demo station 65863,Simulated price,Clinton,NJ,,2.95
+65866,Demo station 65866,Simulated price,Gibson,PA,,4.00
+65868,Demo station 65868,Simulated price,Statesville,NC,,3.83
+65873,Demo station 65873,Simulated price,Fort Chiswell,VA,,3.89
+65883,Demo station 65883,Simulated price,Haubstadt,IN,,3.65
+65885,Demo station 65885,Simulated price,Anna,TX,,3.54
+65978,Demo station 65978,Simulated price,Goodview,MN,,3.65
+65983,Demo station 65983,Simulated price,Edenton,NC,,3.27
+66015,Demo station 66015,Simulated price,Encinal,TX,,3.60
+66016,Demo station 66016,Simulated price,Cannonsburg,KY,,3.16
+66020,Demo station 66020,Simulated price,Pleasant Grove,OH,,3.57
+66021,Demo station 66021,Simulated price,Shepherdsville,KY,,3.23
+66022,Demo station 66022,Simulated price,Tolleson,AZ,,3.14
+66023,Demo station 66023,Simulated price,Percival,IA,,3.59
+66024,Demo station 66024,Simulated price,Fort Chiswell,VA,,4.10
+66026,Demo station 66026,Simulated price,Effingham,IL,,3.93
+66036,Demo station 66036,Simulated price,Birmingham,AL,,3.95
+66037,Demo station 66037,Simulated price,Prescott,AR,,3.36
+66038,Demo station 66038,Simulated price,Shelley,ID,,3.05
+66039,Demo station 66039,Simulated price,Richmond,LA,,3.56
+66040,Demo station 66040,Simulated price,New Kingman-Butler,AZ,,3.49
+66041,Demo station 66041,Simulated price,Rufus,OR,,3.17
+66043,Demo station 66043,Simulated price,Midlothian,TX,,3.43
+66044,Demo station 66044,Simulated price,Mango,FL,,3.54
+66050,Demo station 66050,Simulated price,Richfield,OH,,4.11
+66054,Demo station 66054,Simulated price,South Greeley,WY,,3.81
+66057,Demo station 66057,Simulated price,Beloit,WI,,3.15
+66061,Demo station 66061,Simulated price,Lamar,PA,,3.84
+66062,Demo station 66062,Simulated price,Meadow View Addition,SD,,4.10
+66065,Demo station 66065,Simulated price,North Corbin,KY,,3.17
+66078,Demo station 66078,Simulated price,Hartford,TN,,3.64
+66093,Demo station 66093,Simulated price,Stewartville,MN,,3.79
+66106,Demo station 66106,Simulated price,Beaver,UT,,3.64
+66110,Demo station 66110,Simulated price,Sergeant Bluff,IA,,2.91
+66114,Demo station 66114,Simulated price,Saint Joseph,MO,,2.99
+66119,Demo station 66119,Simulated price,Mitchell,IL,,3.38
+66120,Demo station 66120,Simulated price,Kodak,TN,,3.45
+66122,Demo station 66122,Simulated price,Tuscola,IL,,3.74
+66126,Demo station 66126,Simulated price,Greenwood,LA,,2.92
+66131,Demo station 66131,Simulated price,Fords,NJ,,3.80
+66133,Demo station 66133,Simulated price,Polk City,FL,,4.02
+66135,Demo station 66135,Simulated price,Ensley,FL,,3.89
+66137,Demo station 66137,Simulated price,Slidell,LA,,3.29
+66138,Demo station 66138,Simulated price,Jenkinsburg,GA,,3.97
+66139,Demo station 66139,Simulated price,Toms Brook,VA,,3.41
+66152,Demo station 66152,Simulated price,Whiteland,IN,,3.52
+66155,Demo station 66155,Simulated price,Wells Branch,TX,,4.13
+66177,Demo station 66177,Simulated price,Candor,NC,,3.49
+66179,Demo station 66179,Simulated price,Fernley,NV,,3.23
+66182,Demo station 66182,Simulated price,Bibb City,GA,,2.97
+66183,Demo station 66183,Simulated price,Forest,MS,,3.01
+66196,Demo station 66196,Simulated price,Italy,TX,,3.30
+66221,Demo station 66221,Simulated price,East Troy,WI,,3.29
+66227,Demo station 66227,Simulated price,Mount Vernon,IL,,4.09
+66229,Demo station 66229,Simulated price,Marion,NC,,3.61
+66230,Demo station 66230,Simulated price,Colby,KS,,3.51
+66235,Demo station 66235,Simulated price,Richmond,KY,,3.38
+66236,Demo station 66236,Simulated price,Aurora,NE,,3.94
+66237,Demo station 66237,Simulated price,Pajarito Mesa,NM,,3.02
+66249,Demo station 66249,Simulated price,Epping,NH,,3.93
+66250,Demo station 66250,Simulated price,Wake Forest,NC,,3.55
+66257,Demo station 66257,Simulated price,Wamsutter,WY,,3.43
+66259,Demo station 66259,Simulated price,Temple,TX,,3.64
+66261,Demo station 66261,Simulated price,Dunn,NC,,3.15
+66267,Demo station 66267,Simulated price,Roselawn,IN,,3.04
+66273,Demo station 66273,Simulated price,Attalla,AL,,4.10
+66285,Demo station 66285,Simulated price,Tucker,GA,,2.93
+66286,Demo station 66286,Simulated price,Farragut,TN,,3.29
+66292,Demo station 66292,Simulated price,Waco,GA,,3.69
+66293,Demo station 66293,Simulated price,Wildwood,GA,,3.14
+66294,Demo station 66294,Simulated price,Wacousta,MI,,2.95
+66295,Demo station 66295,Simulated price,Caledonia,WI,,3.76
+66300,Demo station 66300,Simulated price,Stanton,TN,,3.89
+66310,Demo station 66310,Simulated price,Smithton,PA,,3.76
+66313,Demo station 66313,Simulated price,Matthews,MO,,2.90
+66317,Demo station 66317,Simulated price,Christiana,TN,,2.99
+66320,Demo station 66320,Simulated price,Imlay City,MI,,3.03
+66322,Demo station 66322,Simulated price,Ina,IL,,3.24
+66323,Demo station 66323,Simulated price,Bonner-West Riverside,MT,,3.75
+66329,Demo station 66329,Simulated price,East Gaffney,SC,,4.01
+66338,Demo station 66338,Simulated price,Mount Pleasant,TX,,3.12
+66342,Demo station 66342,Simulated price,Vienna,GA,,3.49
+66346,Demo station 66346,Simulated price,Crawfordsville,IN,,3.82
+66352,Demo station 66352,Simulated price,Winnebago,WI,,3.65
+66355,Demo station 66355,Simulated price,Campobello,SC,,3.03
+66357,Demo station 66357,Simulated price,Utica,IL,,3.57
+66362,Demo station 66362,Simulated price,Florence,SC,,3.54
+66363,Demo station 66363,Simulated price,Belle Plaine,KS,,4.12
+66365,Demo station 66365,Simulated price,Ringoes,NJ,,3.74
+66368,Demo station 66368,Simulated price,Waterloo,NY,,4.11
+66372,Demo station 66372,Simulated price,Belton,TX,,3.86
+66377,Demo station 66377,Simulated price,Everman,TX,,4.12
+66388,Demo station 66388,Simulated price,Pinehurst,GA,,3.51
+66396,Demo station 66396,Simulated price,Kentwood,LA,,3.18
+66404,Demo station 66404,Simulated price,Garland,TX,,3.95
+66405,Demo station 66405,Simulated price,Buena Vista,MI,,3.69
+66406,Demo station 66406,Simulated price,Skippers,VA,,3.47
+66420,Demo station 66420,Simulated price,Superior,MT,,4.13
+66447,Demo station 66447,Simulated price,Dwight,IL,,3.23
+66449,Demo station 66449,Simulated price,Blytheville,AR,,3.85
+66470,Demo station 66470,Simulated price,Prattville,AL,,3.33
+66478,Demo station 66478,Simulated price,Tecumseh,KS,,3.63
+66480,Demo station 66480,Simulated price,Horse Cave,KY,,2.94
+66487,Demo station 66487,Simulated price,Lyons,IL,,4.01
+66488,Demo station 66488,Simulated price,Farmer City,IL,,3.47
+66496,Demo station 66496,Simulated price,East Milton,FL,,4.06
+66512,Demo station 66512,Simulated price,Newport,MI,,3.72
+66523,Demo station 66523,Simulated price,Unionville,GA,,4.06
+66525,Demo station 66525,Simulated price,Walbridge,OH,,2.94
+66534,Demo station 66534,Simulated price,Boonville,MO,,3.16
+66538,Demo station 66538,Simulated price,Neola,IA,,3.40
+66550,Demo station 66550,Simulated price,Umatilla,OR,,4.04
+66613,Demo station 66613,Simulated price,Vinton,LA,,3.09
+66615,Demo station 66615,Simulated price,Waukesha,WI,,3.45
+66628,Demo station 66628,Simulated price,Savannah,GA,,3.55
+66631,Demo station 66631,Simulated price,Lake Odessa,MI,,4.04
+66659,Demo station 66659,Simulated price,Mitchell,IN,,3.52
+66667,Demo station 66667,Simulated price,Hillcrest,IL,,3.07
+66670,Demo station 66670,Simulated price,Lillington,NC,,4.04
+66715,Demo station 66715,Simulated price,Firestone,CO,,3.41
+66728,Demo station 66728,Simulated price,Wytheville,VA,,2.96
+66746,Demo station 66746,Simulated price,Bryant,AR,,3.26
+66747,Demo station 66747,Simulated price,Roscoe,IL,,3.57
+66756,Demo station 66756,Simulated price,Osceola,IA,,3.89
+66760,Demo station 66760,Simulated price,Brookdale,SC,,3.24
+66762,Demo station 66762,Simulated price,Ennis,TX,,3.70
+66763,Demo station 66763,Simulated price,Wadesboro,NC,,3.03
+66769,Demo station 66769,Simulated price,Kingsland,GA,,2.93
+66771,Demo station 66771,Simulated price,Doolittle,TX,,3.99
+66776,Demo station 66776,Simulated price,Alvada,OH,,3.98
+66778,Demo station 66778,Simulated price,Stroud,OK,,3.00
+66787,Demo station 66787,Simulated price,Rawls Springs,MS,,3.91
+66788,Demo station 66788,Simulated price,Sweetwater,TN,,3.04
+66793,Demo station 66793,Simulated price,Hanahan,SC,,3.42
+66796,Demo station 66796,Simulated price,Bridgeville,DE,,3.79
+66803,Demo station 66803,Simulated price,Pharr,TX,,3.25
+66805,Demo station 66805,Simulated price,Ringgold,GA,,3.76
+66809,Demo station 66809,Simulated price,Wapello,IA,,4.09
+66819,Demo station 66819,Simulated price,Dixon,IL,,2.93
+66822,Demo station 66822,Simulated price,Sherman,MS,,3.28
+66834,Demo station 66834,Simulated price,Minonk,IL,,3.43
+66838,Demo station 66838,Simulated price,Milroy,PA,,4.14
+66844,Demo station 66844,Simulated price,Kingsville,TX,,3.15
+66848,Demo station 66848,Simulated price,Senatobia,MS,,3.48
+66853,Demo station 66853,Simulated price,Kingsville,TX,,3.74
+66858,Demo station 66858,Simulated price,Guadalupe,AZ,,3.13
+66862,Demo station 66862,Simulated price,Baxter,TN,,4.04
+66865,Demo station 66865,Simulated price,Wichita Falls,TX,,3.97
+66867,Demo station 66867,Simulated price,Maquoketa,IA,,3.51
+66870,Demo station 66870,Simulated price,Napoleon,OH,,2.93
+66874,Demo station 66874,Simulated price,Lubbock,TX,,3.18
+66876,Demo station 66876,Simulated price,Mortons Gap,KY,,3.62
+66877,Demo station 66877,Simulated price,Lolo,MT,,3.27
+66879,Demo station 66879,Simulated price,Hattieville,AR,,3.96
+66890,Demo station 66890,Simulated price,Middlesboro,KY,,3.09
+66892,Demo station 66892,Simulated price,Marshall,MI,,3.23
+66894,Demo station 66894,Simulated price,Muskogee,OK,,3.87
+66897,Demo station 66897,Simulated price,Hope Hull,AL,,3.17
+66898,Demo station 66898,Simulated price,Colonial Heights,VA,,2.99
+66899,Demo station 66899,Simulated price,Riverview,SC,,2.98
+66908,Demo station 66908,Simulated price,Fort Chiswell,VA,,3.33
+66911,Demo station 66911,Simulated price,Toomsuba,MS,,4.15
+66912,Demo station 66912,Simulated price,Cedar City,UT,,3.40
+66914,Demo station 66914,Simulated price,Kenly,NC,,4.04
+66920,Demo station 66920,Simulated price,Charlotte,NC,,3.57
+66922,Demo station 66922,Simulated price,Odessa,TX,,4.01
+66923,Demo station 66923,Simulated price,Commerce,GA,,3.40
+66925,Demo station 66925,Simulated price,Edgemoor,SC,,3.29
+66928,Demo station 66928,Simulated price,Ranchos Penitas West Colonia,TX,,3.56
+66931,Demo station 66931,Simulated price,Center Point,IA,,2.92
+66932,Demo station 66932,Simulated price,Monmouth,IL,,4.03
+66937,Demo station 66937,Simulated price,Rolla,MO,,3.93
+66941,Demo station 66941,Simulated price,Caddo Mills,TX,,3.34
+66942,Demo station 66942,Simulated price,Perry,UT,,4.03
+66944,Demo station 66944,Simulated price,Ormond-by-the-Sea,FL,,3.71
+66945,Demo station 66945,Simulated price,Quinton,VA,,3.88
+66948,Demo station 66948,Simulated price,North Syracuse,NY,,3.66
+66953,Demo station 66953,Simulated price,Memphis,IN,,3.20
+66955,Demo station 66955,Simulated price,Yuma,AZ,,3.34
+66956,Demo station 66956,Simulated price,Calvert City,KY,,2.99
+66957,Demo station 66957,Simulated price,Spring Hill,TN,,2.98
+66959,Demo station 66959,Simulated price,Meridian,MS,,3.00
+66962,Demo station 66962,Simulated price,Fairland,IN,,3.40
+66964,Demo station 66964,Simulated price,Upper Sandusky,OH,,3.95
+66966,Demo station 66966,Simulated price,Milledgeville,OH,,3.95
+66972,Demo station 66972,Simulated price,Four Lakes,WA,,3.83
+66987,Demo station 66987,Simulated price,Boneville,GA,,3.60
+66994,Demo station 66994,Simulated price,Napoleon,OH,,3.98
+66997,Demo station 66997,Simulated price,Minden,LA,,3.96
+67008,Demo station 67008,Simulated price,Troy,IL,,3.30
+67009,Demo station 67009,Simulated price,Clear Lake,IA,,3.56
+67030,Demo station 67030,Simulated price,Albert Lea,MN,,3.54
+67034,Demo station 67034,Simulated price,North Baltimore,OH,,3.38
+67037,Demo station 67037,Simulated price,Burbank,OH,,3.51
+67039,Demo station 67039,Simulated price,Fenton,MO,,3.73
+67040,Demo station 67040,Simulated price,Dothan,AL,,3.83
+67044,Demo station 67044,Simulated price,Vicksburg,AZ,,3.05
+67047,Demo station 67047,Simulated price,Mitchell,SD,,3.60
+67054,Demo station 67054,Simulated price,Salt Lake City,UT,,3.12
+67055,Demo station 67055,Simulated price,McCammon,ID,,3.32
+67056,Demo station 67056,Simulated price,Erskine,MN,,3.83
+67057,Demo station 67057,Simulated price,North Chatham,NY,,3.03
+67060,Demo station 67060,Simulated price,Tumwater,WA,,3.27
+67064,Demo station 67064,Simulated price,Hinton,OK,,3.81
+67065,Demo station 67065,Simulated price,Greenwood,LA,,3.69
+67066,Demo station 67066,Simulated price,Newton,IA,,3.75
+67067,Demo station 67067,Simulated price,Hudson,CO,,3.01
+67069,Demo station 67069,Simulated price,Limon,CO,,3.12
+67070,Demo station 67070,Simulated price,Belle Meade,TN,,3.14
+67073,Demo station 67073,Simulated price,Lake Arthur Estates,PA,,3.43
+67081,Demo station 67081,Simulated price,Hogansville,GA,,3.93
+67082,Demo station 67082,Simulated price,Halfway,MD,,3.81
+67085,Demo station 67085,Simulated price,Mahwah,NJ,,3.37
+67086,Demo station 67086,Simulated price,Swansboro,NC,,3.49
+67087,Demo station 67087,Simulated price,Rocky Point,NC,,3.01
+67088,Demo station 67088,Simulated price,Pomaria,SC,,4.00
+67091,Demo station 67091,Simulated price,Silver City,NC,,3.08
+67095,Demo station 67095,Simulated price,Chocowinity,NC,,3.23
+67101,Demo station 67101,Simulated price,Midland,NC,,3.15
+67106,Demo station 67106,Simulated price,Prince George,VA,,3.74
+67108,Demo station 67108,Simulated price,Longs,SC,,3.33
+67109,Demo station 67109,Simulated price,South Suffolk,VA,,3.47
+67113,Demo station 67113,Simulated price,Columbus,WI,,3.73
+67120,Demo station 67120,Simulated price,Lee,FL,,3.47
+67125,Demo station 67125,Simulated price,Hubbard,OH,,3.12
+67127,Demo station 67127,Simulated price,Falkville,AL,,3.50
+67129,Demo station 67129,Simulated price,Colby,KS,,3.73
+67130,Demo station 67130,Simulated price,Channahon,IL,,3.43
+67133,Demo station 67133,Simulated price,Wells,NV,,3.35
+67137,Demo station 67137,Simulated price,Winnemucca,NV,,3.80
+67151,Demo station 67151,Simulated price,Monroe,IA,,3.76
+67155,Demo station 67155,Simulated price,Hagarstown,IL,,3.96
+67162,Demo station 67162,Simulated price,Guernsey,IA,,3.94
+67163,Demo station 67163,Simulated price,Shartlesville,PA,,3.89
+67164,Demo station 67164,Simulated price,Scipio,UT,,3.69
+67167,Demo station 67167,Simulated price,Ontario,OR,,2.98
+67168,Demo station 67168,Simulated price,Ellis,KS,,3.22
+67175,Demo station 67175,Simulated price,Cresco,IA,,3.46
+67182,Demo station 67182,Simulated price,Calmar,IA,,3.43
+67186,Demo station 67186,Simulated price,Fairmont,MN,,3.40
+67193,Demo station 67193,Simulated price,Rushford,MN,,3.99
+67195,Demo station 67195,Simulated price,Blue Earth,MN,,3.58
+67196,Demo station 67196,Simulated price,Eyota,MN,,3.97
+67200,Demo station 67200,Simulated price,Spencer,WI,,3.34
+67202,Demo station 67202,Simulated price,Blair,WI,,4.03
+67211,Demo station 67211,Simulated price,Ripon,WI,,3.20
+67219,Demo station 67219,Simulated price,Ladysmith,WI,,3.34
+67220,Demo station 67220,Simulated price,Verona,WI,,3.56
+67221,Demo station 67221,Simulated price,Oshkosh,WI,,3.63
+67223,Demo station 67223,Simulated price,Rice Lake,WI,,3.38
+67229,Demo station 67229,Simulated price,Hortonville,WI,,3.27
+67233,Demo station 67233,Simulated price,Brillion,WI,,3.77
+67234,Demo station 67234,Simulated price,Union Center,WI,,3.58
+67242,Demo station 67242,Simulated price,Elkin,NC,,3.74
+67243,Demo station 67243,Simulated price,Golden Shores,AZ,,3.99
+67255,Demo station 67255,Simulated price,Fernwood,MS,,3.42
+67265,Demo station 67265,Simulated price,Lincoln,ME,,3.54
+67271,Demo station 67271,Simulated price,Belle Plaine,MN,,3.26
+67272,Demo station 67272,Simulated price,Columbia Falls,MT,,3.35
+67274,Demo station 67274,Simulated price,Manchester,IA,,3.23
+67282,Demo station 67282,Simulated price,Chambersburg,PA,,3.79
+67283,Demo station 67283,Simulated price,Gordonsville,TN,,3.27
+67284,Demo station 67284,Simulated price,North Platte,NE,,3.71
+67292,Demo station 67292,Simulated price,Steele,AL,,3.98
+67293,Demo station 67293,Simulated price,Fox Lake,WI,,3.40
+67302,Demo station 67302,Simulated price,Sherburn,MN,,3.16
+67303,Demo station 67303,Simulated price,Elk Point,SD,,3.88
+67316,Demo station 67316,Simulated price,Boise City,OK,,3.39
+67321,Demo station 67321,Simulated price,Batesville,MS,,3.23
+67322,Demo station 67322,Simulated price,Belden,MS,,3.22
+67329,Demo station 67329,Simulated price,Fair Play,SC,,3.58
+67331,Demo station 67331,Simulated price,Mc Calla,AL,,3.65
+67348,Demo station 67348,Simulated price,Conneaut,OH,,3.78
+67357,Demo station 67357,Simulated price,West Fargo,ND,,4.01
+67362,Demo station 67362,Simulated price,Bard,NM,,3.92
+67365,Demo station 67365,Simulated price,Manitowoc,WI,,3.50
+67366,Demo station 67366,Simulated price,New Berlin,WI,,2.93
+67368,Demo station 67368,Simulated price,Wisconsin Dells,WI,,3.11
+67381,Demo station 67381,Simulated price,Branchville,SC,,2.95
+67393,Demo station 67393,Simulated price,Buckeye,AZ,,3.06
+67395,Demo station 67395,Simulated price,Moscow,IA,,3.95
+67401,Demo station 67401,Simulated price,Hutchins,TX,,4.08
+67404,Demo station 67404,Simulated price,Montour,IA,,3.87
+67408,Demo station 67408,Simulated price,Stockton,IL,,4.07
+67411,Demo station 67411,Simulated price,Pueblo,CO,,3.73
+67414,Demo station 67414,Simulated price,Alexandria,MN,,3.93
+67416,Demo station 67416,Simulated price,Muscatine,IA,,3.05
+67419,Demo station 67419,Simulated price,Emerson,GA,,3.60
+67420,Demo station 67420,Simulated price,Nunnelly,TN,,3.17
+67421,Demo station 67421,Simulated price,Hearne,TX,,3.42
+67428,Demo station 67428,Simulated price,East Newark,NJ,,4.08
+67429,Demo station 67429,Simulated price,South Bound Brook,NJ,,3.48
+67434,Demo station 67434,Simulated price,Cameron,MO,,3.98
+67438,Demo station 67438,Simulated price,Lowell,FL,,3.17
+67442,Demo station 67442,Simulated price,Niota,TN,,3.33
+67443,Demo station 67443,Simulated price,Monteagle,TN,,3.26
+67613,Demo station 67613,Simulated price,Cedar Falls,IA,,3.68
+67620,Demo station 67620,Simulated price,Pauls Valley,OK,,3.73
+67622,Demo station 67622,Simulated price,Napavine,WA,,3.85
+67623,Demo station 67623,Simulated price,Post Falls,ID,,3.70
+67624,Demo station 67624,Simulated price,Bennett,CO,,2.99
+67625,Demo station 67625,Simulated price,Cottondale,FL,,3.05
+67626,Demo station 67626,Simulated price,Hutchinson,MN,,3.80
+67628,Demo station 67628,Simulated price,Roselawn,IN,,4.05
+67629,Demo station 67629,Simulated price,Rogers,MN,,3.23
+67630,Demo station 67630,Simulated price,Chilton,WI,,3.59
+67635,Demo station 67635,Simulated price,Lemoyne,OH,,4.05
+67636,Demo station 67636,Simulated price,Ottawa,KS,,3.48
+67657,Demo station 67657,Simulated price,Zumbrota,MN,,3.81
+67658,Demo station 67658,Simulated price,Little York,NY,,3.95
+67664,Demo station 67664,Simulated price,Godley,TX,,3.91
+67682,Demo station 67682,Simulated price,Beloit,KS,,3.45
+67683,Demo station 67683,Simulated price,Cozad,NE,,3.95
+67686,Demo station 67686,Simulated price,Hesston,KS,,4.11
+67701,Demo station 67701,Simulated price,Casselton,ND,,3.30
+67702,Demo station 67702,Simulated price,Connerton,FL,,3.06
+67705,Demo station 67705,Simulated price,Sixmile Run,NJ,,3.63
+67707,Demo station 67707,Simulated price,Bound Brook,NJ,,3.31
+67715,Demo station 67715,Simulated price,Elk City,OK,,3.32
+67724,Demo station 67724,Simulated price,Strafford,MO,,3.86
+67726,Demo station 67726,Simulated price,Greenville,NC,,3.77
+67728,Demo station 67728,Simulated price,Vanceboro,NC,,3.35
+67736,Demo station 67736,Simulated price,Fabens,TX,,3.47
+67749,Demo station 67749,Simulated price,Midland,TX,,3.03
+67755,Demo station 67755,Simulated price,North Charleston,SC,,3.36
+67762,Demo station 67762,Simulated price,Childress,TX,,2.95
+67768,Demo station 67768,Simulated price,Lewisport,KY,,4.10
+67789,Demo station 67789,Simulated price,Corinne,UT,,3.07
+67795,Demo station 67795,Simulated price,Dayton,IL,,2.92
+67798,Demo station 67798,Simulated price,Ozark,AL,,3.19
+67815,Demo station 67815,Simulated price,Monrovia,IN,,3.02
+67818,Demo station 67818,Simulated price,Mabelvale,AR,,3.21
+67820,Demo station 67820,Simulated price,Supply,NC,,3.61
+67822,Demo station 67822,Simulated price,Greenville,SC,,3.55
+67824,Demo station 67824,Simulated price,Troy,AL,,3.38
+67827,Demo station 67827,Simulated price,Richland,GA,,3.70
+67829,Demo station 67829,Simulated price,Marshall,WI,,2.92
+67859,Demo station 67859,Simulated price,Falfurrias,TX,,3.08
+67860,Demo station 67860,Simulated price,Oakland,MS,,3.65
+67861,Demo station 67861,Simulated price,Chariton,IA,,3.38
+67862,Demo station 67862,Simulated price,Spiceland,IN,,3.50
+67865,Demo station 67865,Simulated price,Bunche Park,FL,,3.17
+67871,Demo station 67871,Simulated price,Naples,UT,,3.85
+67874,Demo station 67874,Simulated price,New Cumberland,PA,,3.42
+67875,Demo station 67875,Simulated price,Beebe,AR,,3.72
+67877,Demo station 67877,Simulated price,Smyrna,TN,,4.07
+67884,Demo station 67884,Simulated price,Aztec,NM,,3.27
+67886,Demo station 67886,Simulated price,De Beque,CO,,2.93
+67910,Demo station 67910,Simulated price,Deepwater,NJ,,3.18
+67922,Demo station 67922,Simulated price,Minden,LA,,3.98
+67924,Demo station 67924,Simulated price,Adrian,MN,,3.90
+67938,Demo station 67938,Simulated price,Elwood,UT,,3.48
+67943,Demo station 67943,Simulated price,Dale,IN,,4.03
+67957,Demo station 67957,Simulated price,Hialeah Gardens,FL,,3.80
+67976,Demo station 67976,Simulated price,Lena,WI,,2.90
+67977,Demo station 67977,Simulated price,Sloan,IA,,2.98
+67997,Demo station 67997,Simulated price,Byron,GA,,3.18
+68012,Demo station 68012,Simulated price,Greenwood,DE,,3.61
+68017,Demo station 68017,Simulated price,Prescott,AZ,,3.05
+68030,Demo station 68030,Simulated price,Augusta,GA,,2.92
+68033,Demo station 68033,Simulated price,Gracewood,GA,,3.46
+68036,Demo station 68036,Simulated price,Amesbury,MA,,3.20
+68048,Demo station 68048,Simulated price,Marcus,IA,,3.36
+68093,Demo station 68093,Simulated price,Adrian,MI,,4.02
+68107,Demo station 68107,Simulated price,Pine City,MN,,3.85
+68112,Demo station 68112,Simulated price,Mendota Heights,MN,,3.32
+68122,Demo station 68122,Simulated price,Roseau,MN,,3.90
+68124,Demo station 68124,Simulated price,Marshallville,OH,,4.12
+68147,Demo station 68147,Simulated price,New Albany,MS,,3.49
+68151,Demo station 68151,Simulated price,Rogersville,MO,,4.02
+68154,Demo station 68154,Simulated price,Kankakee,IL,,3.00
+68155,Demo station 68155,Simulated price,Milesburg,PA,,2.92
+68158,Demo station 68158,Simulated price,Hamburg,PA,,3.64
+68167,Demo station 68167,Simulated price,Cayuga,NY,,3.39
+68211,Demo station 68211,Simulated price,Amarillo,TX,,3.45
+68212,Demo station 68212,Simulated price,Southern Shops,SC,,4.13
+68243,Demo station 68243,Simulated price,Tacoma,WA,,3.17
+68257,Demo station 68257,Simulated price,Dwight,IL,,3.35
+68274,Demo station 68274,Simulated price,Marlin,TX,,4.15
+68276,Demo station 68276,Simulated price,New Hampton,IA,,3.45
+68294,Demo station 68294,Simulated price,Knoxville,IL,,3.10
+68298,Demo station 68298,Simulated price,Griffith,IN,,2.94
+68301,Demo station 68301,Simulated price,McQueeney,TX,,2.96
+68330,Demo station 68330,Simulated price,George,WA,,3.23
+68332,Demo station 68332,Simulated price,Colfax,NC,,3.92
+68335,Demo station 68335,Simulated price,Mc Donald,TN,,3.51
+68339,Demo station 68339,Simulated price,Comfort,TX,,3.42
+68347,Demo station 68347,Simulated price,Venice,IL,,3.16
+68359,Demo station 68359,Simulated price,Jasper,AL,,3.42
+68362,Demo station 68362,Simulated price,Fayetteville,PA,,3.58
+68365,Demo station 68365,Simulated price,Abbeville,SC,,3.54
+68367,Demo station 68367,Simulated price,Anthony,TX,,3.10
+68369,Demo station 68369,Simulated price,Ozark,AR,,3.64
+68375,Demo station 68375,Simulated price,Harrisonburg,VA,,3.68
+68377,Demo station 68377,Simulated price,Vaucluse,SC,,3.81
+68378,Demo station 68378,Simulated price,North Street,MI,,3.82
+68386,Demo station 68386,Simulated price,Clintonville,WI,,2.90
+68403,Demo station 68403,Simulated price,Loganville,PA,,3.81
+68405,Demo station 68405,Simulated price,Buffalo,TX,,3.26
+68416,Demo station 68416,Simulated price,Lamesa,TX,,3.53
+68451,Demo station 68451,Simulated price,Lime Springs,IA,,3.33
+68458,Demo station 68458,Simulated price,Coopersville,MI,,2.96
+68476,Demo station 68476,Simulated price,Atmore,AL,,4.11
+68494,Demo station 68494,Simulated price,South Hill,VA,,3.28
+68531,Demo station 68531,Simulated price,Urbana,IA,,4.12
+68535,Demo station 68535,Simulated price,Prairie du Chien,WI,,3.61
+68572,Demo station 68572,Simulated price,New Iberia,LA,,3.95
+68588,Demo station 68588,Simulated price,Orange,MA,,3.67
+68613,Demo station 68613,Simulated price,Marietta,PA,,3.00
+68622,Demo station 68622,Simulated price,Flatwoods,WV,,3.51
+68623,Demo station 68623,Simulated price,New Haven,IN,,3.71
+68624,Demo station 68624,Simulated price,Moss Point,MS,,3.22
+68625,Demo station 68625,Simulated price,Roberts,WI,,3.88
+68630,Demo station 68630,Simulated price,Loma Linda,MO,,2.96
+68642,Demo station 68642,Simulated price,Colfax,NC,,3.25
+68643,Demo station 68643,Simulated price,Wade,NC,,3.56
+68650,Demo station 68650,Simulated price,Silverton,OH,,2.95
+68653,Demo station 68653,Simulated price,Kohler,WI,,3.10
+68671,Demo station 68671,Simulated price,Fairmont,NE,,3.63
+68689,Demo station 68689,Simulated price,Roanoke,LA,,3.26
+68691,Demo station 68691,Simulated price,Pulaski,NY,,3.21
+68696,Demo station 68696,Simulated price,Beeville,TX,,4.01
+68697,Demo station 68697,Simulated price,Laredo,TX,,3.39
+68698,Demo station 68698,Simulated price,Frankfort Square,IL,,3.92
+68702,Demo station 68702,Simulated price,Gaffney,SC,,3.12
+68708,Demo station 68708,Simulated price,Eldridge,IA,,3.45
+68722,Demo station 68722,Simulated price,Roosevelt,UT,,3.58
+68734,Demo station 68734,Simulated price,Shelley,ID,,3.62
+68737,Demo station 68737,Simulated price,Stevens Point,WI,,3.03
+68798,Demo station 68798,Simulated price,Nogales,AZ,,3.59
+68799,Demo station 68799,Simulated price,Morton,MS,,3.57
+68803,Demo station 68803,Simulated price,Leona,TX,,3.19
+68808,Demo station 68808,Simulated price,Loris,SC,,3.21
+68813,Demo station 68813,Simulated price,Eagle,MI,,3.22
+68815,Demo station 68815,Simulated price,Natalia,TX,,3.32
+68821,Demo station 68821,Simulated price,Elma,NY,,3.04
+68840,Demo station 68840,Simulated price,Sweetwater,TX,,3.57
+68843,Demo station 68843,Simulated price,Elmendorf,TX,,3.27
+68845,Demo station 68845,Simulated price,Skippers,VA,,3.16
+68860,Demo station 68860,Simulated price,Pearsall,TX,,2.95
+68874,Demo station 68874,Simulated price,Buckeye,AZ,,2.97
+68875,Demo station 68875,Simulated price,Kernersville,NC,,3.51
+68885,Demo station 68885,Simulated price,Cotulla,TX,,3.36
+68890,Demo station 68890,Simulated price,Cammack Village,AR,,3.93
+68891,Demo station 68891,Simulated price,Lenoir City,TN,,3.83
+68897,Demo station 68897,Simulated price,Jacksboro,TN,,3.85
+68903,Demo station 68903,Simulated price,Gillette,WY,,3.52
+68907,Demo station 68907,Simulated price,Oak Leaf,TX,,4.11
+68915,Demo station 68915,Simulated price,Jackson,NE,,3.50
+68921,Demo station 68921,Simulated price,Fort Valley,GA,,2.92
+68925,Demo station 68925,Simulated price,Forest Lake,MN,,3.29
+68926,Demo station 68926,Simulated price,Jefferson,WI,,3.99
+68928,Demo station 68928,Simulated price,Moriarty,NM,,3.15
+68929,Demo station 68929,Simulated price,High Point,NC,,2.91
+68930,Demo station 68930,Simulated price,Hardeeville,SC,,4.04
+68933,Demo station 68933,Simulated price,Mountville,PA,,4.12
+68938,Demo station 68938,Simulated price,Borger,TX,,3.61
+68946,Demo station 68946,Simulated price,Vandalia,OH,,4.09
+68947,Demo station 68947,Simulated price,Littletown,AZ,,3.08
+68951,Demo station 68951,Simulated price,Neillsville,WI,,3.35
+68959,Demo station 68959,Simulated price,South Vienna,OH,,3.20
+68971,Demo station 68971,Simulated price,Odessa,TX,,3.70
+68976,Demo station 68976,Simulated price,Battle Mountain,NV,,3.09
+68977,Demo station 68977,Simulated price,Monticello,UT,,3.48
+68978,Demo station 68978,Simulated price,Nampa,ID,,3.17
+68979,Demo station 68979,Simulated price,Holbrook,AZ,,3.51
+68982,Demo station 68982,Simulated price,Lake Fenton,MI,,3.20
+68985,Demo station 68985,Simulated price,Eagleville,MO,,3.45
+68987,Demo station 68987,Simulated price,Cotulla,TX,,3.24
+68990,Demo station 68990,Simulated price,Jasper,TN,,3.00
+68991,Demo station 68991,Simulated price,Ritzville,WA,,3.55
+68992,Demo station 68992,Simulated price,Saint Marys,KS,,3.42
+68994,Demo station 68994,Simulated price,Washington,KS,,3.78
+69005,Demo station 69005,Simulated price,Old Washington,OH,,3.99
+69008,Demo station 69008,Simulated price,Algood,TN,,3.50
+69009,Demo station 69009,Simulated price,New Fairview,TX,,3.43
+69010,Demo station 69010,Simulated price,Lufkin,TX,,3.39
+69016,Demo station 69016,Simulated price,Corbin,KY,,3.49
+69028,Demo station 69028,Simulated price,Moraine,OH,,3.17
+69029,Demo station 69029,Simulated price,Venice,IL,,3.30
+69030,Demo station 69030,Simulated price,Red Bank,SC,,3.27
+69037,Demo station 69037,Simulated price,Siler City,NC,,3.59
+69043,Demo station 69043,Simulated price,Rib Mountain,WI,,3.79
+69046,Demo station 69046,Simulated price,Fruitport,MI,,2.98
+69048,Demo station 69048,Simulated price,Speedway,IN,,4.03
+69052,Demo station 69052,Simulated price,Wikieup,AZ,,3.28
+69053,Demo station 69053,Simulated price,Wittmann,AZ,,3.41
+69055,Demo station 69055,Simulated price,Waldo,FL,,4.01
+69064,Demo station 69064,Simulated price,Rich Square,NC,,3.62
+69073,Demo station 69073,Simulated price,Springville,UT,,4.03
+69078,Demo station 69078,Simulated price,Big Spring,TX,,4.12
+69088,Demo station 69088,Simulated price,Perth Amboy,NJ,,2.90
+69096,Demo station 69096,Simulated price,Hermitage,PA,,3.41
+69097,Demo station 69097,Simulated price,Dallas,TX,,3.66
+69098,Demo station 69098,Simulated price,Dripping Springs,TX,,4.06
+69099,Demo station 69099,Simulated price,Duson,LA,,3.72
+69102,Demo station 69102,Simulated price,Rantoul,IL,,3.26
+69103,Demo station 69103,Simulated price,McKinney Acres,TX,,4.07
+69109,Demo station 69109,Simulated price,Sproul,PA,,3.99
+69112,Demo station 69112,Simulated price,Oglesby,IL,,4.08
+69115,Demo station 69115,Simulated price,Hartford,SD,,3.70
+69117,Demo station 69117,Simulated price,Waterville,OH,,2.97
+69119,Demo station 69119,Simulated price,Bernalillo,NM,,3.95
+69122,Demo station 69122,Simulated price,Leland,MS,,2.93
+69124,Demo station 69124,Simulated price,Fort Pierce South,FL,,3.71
+69125,Demo station 69125,Simulated price,Brooklyn,IA,,4.04
+69134,Demo station 69134,Simulated price,Newalla,OK,,3.08
+69142,Demo station 69142,Simulated price,Redlands,CO,,3.08
+69145,Demo station 69145,Simulated price,Ripley,WV,,2.96
+69151,Demo station 69151,Simulated price,Redlands,CO,,3.67
+69152,Demo station 69152,Simulated price,Higginson,AR,,4.15
+69153,Demo station 69153,Simulated price,Good Hope,AL,,3.89
+69155,Demo station 69155,Simulated price,Tonkawa,OK,,3.42
+69173,Demo station 69173,Simulated price,Boscobel,WI,,3.24
+69175,Demo station 69175,Simulated price,Norwood,MN,,3.79
+69177,Demo station 69177,Simulated price,Shelby,IA,,3.28
+69178,Demo station 69178,Simulated price,Tice,FL,,3.55
+69183,Demo station 69183,Simulated price,Milledgeville,OH,,3.58
+69185,Demo station 69185,Simulated price,Franklin,VA,,3.93
+69186,Demo station 69186,Simulated price,Angola,IN,,3.19
+69189,Demo station 69189,Simulated price,Fort Stockton,TX,,3.01
+69190,Demo station 69190,Simulated price,Mossy Head,FL,,3.72
+69201,Demo station 69201,Simulated price,Brainerd,MN,,3.37
+69211,Demo station 69211,Simulated price,Stacy,MN,,3.36
+69220,Demo station 69220,Simulated price,Terra Ceia,FL,,3.81
+69221,Demo station 69221,Simulated price,Morris,IL,,3.91
+69222,Demo station 69222,Simulated price,Childress,TX,,3.80
+69223,Demo station 69223,Simulated price,Ozark,AL,,4.13
+69228,Demo station 69228,Simulated price,Terrell,TX,,3.84
+69229,Demo station 69229,Simulated price,Oakfield,TN,,3.69
+69236,Demo station 69236,Simulated price,Seymour,WI,,2.95
+69237,Demo station 69237,Simulated price,Big Bend,WI,,3.14
+69238,Demo station 69238,Simulated price,Fond du Lac,WI,,3.72
+69250,Demo station 69250,Simulated price,Wellington,CO,,3.99
+69252,Demo station 69252,Simulated price,Youngsville,NC,,4.00
+69288,Demo station 69288,Simulated price,De Witt,IA,,3.89
+69289,Demo station 69289,Simulated price,Duluth,MN,,3.02
+69290,Demo station 69290,Simulated price,Fond du Lac,WI,,3.87
+69291,Demo station 69291,Simulated price,Salina,UT,,3.48
+69294,Demo station 69294,Simulated price,Sparta,WI,,3.38
+69296,Demo station 69296,Simulated price,Scanlon,MN,,4.07
+69297,Demo station 69297,Simulated price,Merrill,WI,,3.72
+69299,Demo station 69299,Simulated price,Cricket,NC,,3.70
+69300,Demo station 69300,Simulated price,Grantsboro,NC,,4.05
+69306,Demo station 69306,Simulated price,Jennings,FL,,2.94
+69307,Demo station 69307,Simulated price,Hamel,IL,,3.08
+69308,Demo station 69308,Simulated price,Middletown,PA,,3.55
+69310,Demo station 69310,Simulated price,Junction,TX,,3.16
+69315,Demo station 69315,Simulated price,Marshall,IL,,3.97
+69318,Demo station 69318,Simulated price,Avenel,NJ,,3.45
+69330,Demo station 69330,Simulated price,Bellevue,WI,,3.76
+69333,Demo station 69333,Simulated price,Wayland,MI,,3.22
+69336,Demo station 69336,Simulated price,Mount Juliet,TN,,3.14
+69338,Demo station 69338,Simulated price,Pierceton,IN,,3.48
+69339,Demo station 69339,Simulated price,Monroe,OH,,3.88
+69354,Demo station 69354,Simulated price,Danville,IN,,3.55
+69369,Demo station 69369,Simulated price,Baden,PA,,3.29
+69374,Demo station 69374,Simulated price,Woodway,TX,,3.95
+69380,Demo station 69380,Simulated price,Bennet,NE,,3.79
+69384,Demo station 69384,Simulated price,Kaukauna,WI,,3.03
+69392,Demo station 69392,Simulated price,Ingalls,IN,,3.28
+69393,Demo station 69393,Simulated price,Kerr,OH,,3.24
+69394,Demo station 69394,Simulated price,Troy,OH,,4.07
+69396,Demo station 69396,Simulated price,Crossville,TN,,4.04
+69397,Demo station 69397,Simulated price,Oakfield,TN,,3.27
+69399,Demo station 69399,Simulated price,Athens,TN,,3.45
+69402,Demo station 69402,Simulated price,Chesterville,OH,,3.46
+69421,Demo station 69421,Simulated price,El Paso,TX,,3.84
+69426,Demo station 69426,Simulated price,Williams,AZ,,3.00
+69439,Demo station 69439,Simulated price,McPherson,KS,,4.14
+69440,Demo station 69440,Simulated price,Woodburn,IN,,3.89
+69441,Demo station 69441,Simulated price,Baird,TX,,3.25
+69454,Demo station 69454,Simulated price,Taylorsville,IN,,3.40
+69455,Demo station 69455,Simulated price,Butler,WI,,3.49
+69459,Demo station 69459,Simulated price,New Baden,IL,,4.06
+69462,Demo station 69462,Simulated price,Poplarville,MS,,3.84
+69467,Demo station 69467,Simulated price,Floresville,TX,,2.90
+69468,Demo station 69468,Simulated price,Perryton,TX,,4.15
+69469,Demo station 69469,Simulated price,Duncan,SC,,3.07
+69474,Demo station 69474,Simulated price,Shorter,AL,,3.34
+69477,Demo station 69477,Simulated price,Bevier,MO,,4.13
+69483,Demo station 69483,Simulated price,State University,AR,,3.44
+69484,Demo station 69484,Simulated price,Adams,WI,,3.35
+69496,Demo station 69496,Simulated price,Shirley,IN,,3.81
+69500,Demo station 69500,Simulated price,West Odessa,TX,,3.85
+69504,Demo station 69504,Simulated price,Plainview,MN,,4.08
+69505,Demo station 69505,Simulated price,Mukwonago,WI,,3.58
+69506,Demo station 69506,Simulated price,Oak Creek,WI,,3.09
+69508,Demo station 69508,Simulated price,Berlin,WI,,3.31
+69510,Demo station 69510,Simulated price,Mayville,MI,,3.12
+69513,Demo station 69513,Simulated price,Abbotsford,WI,,3.85
+69520,Demo station 69520,Simulated price,Perryopolis,PA,,3.15
+69521,Demo station 69521,Simulated price,Nevada,IA,,3.46
+69528,Demo station 69528,Simulated price,Shueyville,IA,,3.01
+69531,Demo station 69531,Simulated price,Clear Lake,IA,,3.39
+69541,Demo station 69541,Simulated price,Vega,TX,,2.99
+69542,Demo station 69542,Simulated price,Robbins,IL,,3.36
+69545,Demo station 69545,Simulated price,Italy,TX,,4.06
+69546,Demo station 69546,Simulated price,Hinckley,MN,,3.74
+69550,Demo station 69550,Simulated price,Proctor,MN,,3.16
+69560,Demo station 69560,Simulated price,Pajarito Mesa,NM,,3.37
+69561,Demo station 69561,Simulated price,Farragut,TN,,3.20
+69562,Demo station 69562,Simulated price,Holt,MI,,2.92
+69563,Demo station 69563,Simulated price,Lexington,KY,,3.47
+69564,Demo station 69564,Simulated price,Baxter,TN,,3.26
+69565,Demo station 69565,Simulated price,Holland,MI,,3.21
+69566,Demo station 69566,Simulated price,Preston Heights,IL,,4.11
+69567,Demo station 69567,Simulated price,Moose Lake,MN,,4.04
+69575,Demo station 69575,Simulated price,Bowmans Addition,MD,,3.63
+69576,Demo station 69576,Simulated price,Atoka,OK,,3.69
+69581,Demo station 69581,Simulated price,Solvay,NY,,3.70
+69584,Demo station 69584,Simulated price,Valliant,OK,,4.03
+69585,Demo station 69585,Simulated price,Sadieville,KY,,3.54
+69588,Demo station 69588,Simulated price,Mesquite,TX,,3.08
+69594,Demo station 69594,Simulated price,Crystal Lawns,IL,,3.58
+69595,Demo station 69595,Simulated price,Columbia,TN,,3.16
+69596,Demo station 69596,Simulated price,Rosemont,IL,,3.80
+69597,Demo station 69597,Simulated price,South Uniontown,PA,,3.98
+69598,Demo station 69598,Simulated price,Berea,OH,,3.06
+69601,Demo station 69601,Simulated price,Texhoma,TX,,3.89
+69612,Demo station 69612,Simulated price,Encinal,TX,,4.07
+69614,Demo station 69614,Simulated price,Heidlersburg,PA,,3.19
+69615,Demo station 69615,Simulated price,Valley,NE,,4.00
+69621,Demo station 69621,Simulated price,Universal City,TX,,3.66
+69625,Demo station 69625,Simulated price,Talmage,PA,,4.06
+69636,Demo station 69636,Simulated price,Wilmington,IL,,3.94
+69637,Demo station 69637,Simulated price,Carol Stream,IL,,4.15
+69647,Demo station 69647,Simulated price,Batavia,IL,,3.63
+69648,Demo station 69648,Simulated price,Burbank,OH,,3.80
+69649,Demo station 69649,Simulated price,Harrisville,PA,,3.80
+69652,Demo station 69652,Simulated price,Plymouth,IN,,4.01
+69654,Demo station 69654,Simulated price,Nowata,OK,,3.66
+69657,Demo station 69657,Simulated price,Ferrisburgh,VT,,3.35
+69659,Demo station 69659,Simulated price,Lesslie,SC,,3.86
+69662,Demo station 69662,Simulated price,Brownwood,TX,,3.16
+69663,Demo station 69663,Simulated price,Seco Mines,TX,,2.99
+69669,Demo station 69669,Simulated price,Midland,TX,,3.80
+69670,Demo station 69670,Simulated price,Austerlitz,NY,,4.12
+69676,Demo station 69676,Simulated price,Milton,GA,,3.54
+69683,Demo station 69683,Simulated price,Bedford Park,IL,,4.11
+69684,Demo station 69684,Simulated price,Weston,WI,,3.08
+69686,Demo station 69686,Simulated price,Virginia,IL,,4.06
+69688,Demo station 69688,Simulated price,Farmer City,IL,,3.59
+69693,Demo station 69693,Simulated price,South Weber,UT,,3.63
+69694,Demo station 69694,Simulated price,Wellsville,UT,,3.68
+69695,Demo station 69695,Simulated price,Bluffdale,UT,,3.77
+69701,Demo station 69701,Simulated price,Fremont,NE,,3.65
+69702,Demo station 69702,Simulated price,Kodak,TN,,3.86
+69709,Demo station 69709,Simulated price,Dumas,TX,,3.29
+69710,Demo station 69710,Simulated price,Sidney,NE,,2.93
+69711,Demo station 69711,Simulated price,Jacksonville,FL,,3.21
+69712,Demo station 69712,Simulated price,Boardman,OR,,3.28
+69715,Demo station 69715,Simulated price,Superior,NE,,3.07
+69719,Demo station 69719,Simulated price,Bellwood,PA,,4.15
+69720,Demo station 69720,Simulated price,South Bay,FL,,3.95
+69723,Demo station 69723,Simulated price,Hampshire,IL,,3.80
+69729,Demo station 69729,Simulated price,Queen City,MO,,3.94
+69740,Demo station 69740,Simulated price,Meadowview,VA,,4.07
+69741,Demo station 69741,Simulated price,Tolleson,AZ,,3.25
+69743,Demo station 69743,Simulated price,Belleville,KS,,3.93
+69744,Demo station 69744,Simulated price,Liberal,KS,,3.59
+69745,Demo station 69745,Simulated price,Santa Rosa,NM,,3.78
+69750,Demo station 69750,Simulated price,New Braunfels,TX,,3.55
+69755,Demo station 69755,Simulated price,Hanahan,SC,,3.36
+69764,Demo station 69764,Simulated price,Fillmore,UT,,2.96
+69766,Demo station 69766,Simulated price,Anna,OH,,3.88
+69782,Demo station 69782,Simulated price,Waterloo,NY,,4.14
+69783,Demo station 69783,Simulated price,Bethel,PA,,3.80
+69786,Demo station 69786,Simulated price,Blytheville,AR,,3.89
+69788,Demo station 69788,Simulated price,Earth City,MO,,3.53
+69789,Demo station 69789,Simulated price,Hawthorne,FL,,4.01
+69790,Demo station 69790,Simulated price,Dyersburg,TN,,3.86
+69791,Demo station 69791,Simulated price,Stratford,TX,,3.34
+69792,Demo station 69792,Simulated price,Brookline,MO,,2.98
+69798,Demo station 69798,Simulated price,Norton,KS,,2.91
+69799,Demo station 69799,Simulated price,Winslow,AZ,,3.17
+69800,Demo station 69800,Simulated price,Alliance,NE,,3.91
+69803,Demo station 69803,Simulated price,Channahon,IL,,3.53
+69809,Demo station 69809,Simulated price,Rogers,MN,,3.62
+69813,Demo station 69813,Simulated price,Shippensburg,PA,,3.07
+69815,Demo station 69815,Simulated price,Miles City,MT,,3.28
+69817,Demo station 69817,Simulated price,Lake,MS,,3.98
+69818,Demo station 69818,Simulated price,Okmulgee,OK,,3.23
+69820,Demo station 69820,Simulated price,Manson,IA,,3.17
+69830,Demo station 69830,Simulated price,Hamburg,PA,,3.12
+69832,Demo station 69832,Simulated price,Long Beach,MS,,3.81
+69835,Demo station 69835,Simulated price,Eads,CO,,3.73
+69837,Demo station 69837,Simulated price,South Holland,IL,,3.39
+69840,Demo station 69840,Simulated price,Chalco,NE,,3.13
+69851,Demo station 69851,Simulated price,Belvidere,IL,,3.96
+69852,Demo station 69852,Simulated price,Two Harbors,MN,,3.57
+69854,Demo station 69854,Simulated price,Poynette,WI,,3.44
+69855,Demo station 69855,Simulated price,Floyd,IA,,3.85
+69856,Demo station 69856,Simulated price,Columbia,SC,,4.03
+69861,Demo station 69861,Simulated price,Marion,IL,,3.39
+69870,Demo station 69870,Simulated price,Oregon,OH,,3.85
+69871,Demo station 69871,Simulated price,Bastrop,TX,,3.25
+69874,Demo station 69874,Simulated price,South Jacksonville,IL,,3.53
+69875,Demo station 69875,Simulated price,Norfolk,NE,,3.62
+69877,Demo station 69877,Simulated price,New London,MO,,4.07
+69878,Demo station 69878,Simulated price,Bensenville,IL,,4.15
+69880,Demo station 69880,Simulated price,Itasca,IL,,3.58
+69881,Demo station 69881,Simulated price,Buffalo,MN,,3.55
+69882,Demo station 69882,Simulated price,Lawrenceburg,TN,,3.43
+69886,Demo station 69886,Simulated price,Syracuse,NE,,3.58
+69888,Demo station 69888,Simulated price,Twin Falls,ID,,3.66
+69894,Demo station 69894,Simulated price,Williston,ND,,3.34
+69895,Demo station 69895,Simulated price,Minooka,IL,,4.15
+69900,Demo station 69900,Simulated price,Springfield,OH,,3.02
+69901,Demo station 69901,Simulated price,Two Rivers,WI,,3.17
+69903,Demo station 69903,Simulated price,Hereford,TX,,4.11
+69904,Demo station 69904,Simulated price,Cunningham,KS,,3.32
+69905,Demo station 69905,Simulated price,Wrightstown,WI,,3.64
+69906,Demo station 69906,Simulated price,Chanute,KS,,3.46
+69907,Demo station 69907,Simulated price,Odem,TX,,3.52
+69908,Demo station 69908,Simulated price,Knoxville,IL,,3.08
+69914,Demo station 69914,Simulated price,Columbia,SC,,2.99
+69921,Demo station 69921,Simulated price,Greenup,IL,,4.02
+69922,Demo station 69922,Simulated price,Brigham City,UT,,4.13
+69927,Demo station 69927,Simulated price,Maugansville,MD,,3.48
+69931,Demo station 69931,Simulated price,Madison,AL,,3.53
+69933,Demo station 69933,Simulated price,Phoenix,AZ,,4.12
+69936,Demo station 69936,Simulated price,Moore Haven,FL,,3.10
+69937,Demo station 69937,Simulated price,Idaho Falls,ID,,4.05
+69938,Demo station 69938,Simulated price,Show Low,AZ,,3.93
+69939,Demo station 69939,Simulated price,Santaquin,UT,,3.49
+69940,Demo station 69940,Simulated price,Harrisonville,MO,,3.41
+69941,Demo station 69941,Simulated price,Weatherford,TX,,3.63
+69945,Demo station 69945,Simulated price,Beech Grove,IN,,3.73
+69946,Demo station 69946,Simulated price,Joice,IA,,3.24
+69954,Demo station 69954,Simulated price,Netcong,NJ,,3.74
+69955,Demo station 69955,Simulated price,Kannapolis,NC,,3.94
+69957,Demo station 69957,Simulated price,Byron,GA,,3.23
+69958,Demo station 69958,Simulated price,Upper Sandusky,OH,,3.58
+69964,Demo station 69964,Simulated price,Statesville,NC,,4.08
+69974,Demo station 69974,Simulated price,Sinton,TX,,3.79
+69975,Demo station 69975,Simulated price,South Hutchinson,KS,,3.49
+69976,Demo station 69976,Simulated price,Lake Delton,WI,,3.99
+69978,Demo station 69978,Simulated price,Paris,TX,,3.39
+69979,Demo station 69979,Simulated price,Prosser,WA,,3.54
+69980,Demo station 69980,Simulated price,Strasburg,PA,,3.12
+69982,Demo station 69982,Simulated price,Annville,PA,,3.13
+69987,Demo station 69987,Simulated price,Hardin,MT,,3.58
+69988,Demo station 69988,Simulated price,Oostburg,WI,,2.98
+69990,Demo station 69990,Simulated price,Ely,NV,,3.04
+69993,Demo station 69993,Simulated price,Giddings,TX,,4.13
+69995,Demo station 69995,Simulated price,Littletown,AZ,,3.98
+70002,Demo station 70002,Simulated price,Magee,MS,,3.92
+70003,Demo station 70003,Simulated price,Clairton,PA,,3.37
+70007,Demo station 70007,Simulated price,Cocoa West,FL,,3.58
+70009,Demo station 70009,Simulated price,Monroe,WI,,3.36
+70010,Demo station 70010,Simulated price,Hampton,IA,,3.85
+70017,Demo station 70017,Simulated price,Brookhaven,WV,,3.25
+70024,Demo station 70024,Simulated price,Ashwaubenon,WI,,2.97
+70026,Demo station 70026,Simulated price,Dalzell,IL,,4.15
+70027,Demo station 70027,Simulated price,South Elgin,IL,,3.47
+70034,Demo station 70034,Simulated price,Summit,IL,,3.56
+70035,Demo station 70035,Simulated price,Battle Ground,IN,,3.94
+70036,Demo station 70036,Simulated price,West Chicago,IL,,3.36
+70037,Demo station 70037,Simulated price,Centerpoint,IN,,3.63
+70038,Demo station 70038,Simulated price,Grand Haven,MI,,3.75
+70041,Demo station 70041,Simulated price,Quinton,VA,,3.93
+70042,Demo station 70042,Simulated price,Iowa Falls,IA,,4.01
+70043,Demo station 70043,Simulated price,Carlton,MN,,3.95
+70044,Demo station 70044,Simulated price,South Holland,IL,,3.31
+70049,Demo station 70049,Simulated price,Cedar Rapids,IA,,2.92
+70053,Demo station 70053,Simulated price,Middleton,WI,,2.95
+70067,Demo station 70067,Simulated price,Black River Falls,WI,,3.11
+70083,Demo station 70083,Simulated price,Black Earth,WI,,3.32
+70084,Demo station 70084,Simulated price,Park City,IL,,4.13
+70085,Demo station 70085,Simulated price,Elk Grove Village,IL,,3.55
+70087,Demo station 70087,Simulated price,Harrison,NJ,,3.17
+70088,Demo station 70088,Simulated price,Park Falls,WI,,3.42
+70090,Demo station 70090,Simulated price,Hurricane Mills,TN,,3.44
+70091,Demo station 70091,Simulated price,Effingham,IL,,3.81
+70095,Demo station 70095,Simulated price,Bridgeport,TX,,2.95
+70097,Demo station 70097,Simulated price,Sheboygan Falls,WI,,3.33
+70099,Demo station 70099,Simulated price,Gainesville,TX,,3.35
+70100,Demo station 70100,Simulated price,Hope Hull,AL,,3.72
+70104,Demo station 70104,Simulated price,Brush,CO,,3.77
+70106,Demo station 70106,Simulated price,Troy,TX,,2.92
+70107,Demo station 70107,Simulated price,Lexington,OH,,3.39
+70111,Demo station 70111,Simulated price,DeForest,WI,,3.37
+70125,Demo station 70125,Simulated price,North Lima,OH,,3.12
+70126,Demo station 70126,Simulated price,Bellville,OH,,3.93
+70127,Demo station 70127,Simulated price,New Alexandria,PA,,3.87
+70128,Demo station 70128,Simulated price,Oakfield,TN,,3.66
+70135,Demo station 70135,Simulated price,Lebanon,MO,,4.06
+70137,Demo station 70137,Simulated price,Spry,PA,,4.08
+70140,Demo station 70140,Simulated price,North Vernon,IN,,3.33
+70143,Demo station 70143,Simulated price,Clearwater,MN,,3.32
+70144,Demo station 70144,Simulated price,Rudy,AR,,3.83
+70151,Demo station 70151,Simulated price,Rice,TX,,3.25
+70157,Demo station 70157,Simulated price,Waterloo,IA,,3.83
+70158,Demo station 70158,Simulated price,Summerville,SC,,4.12
+70159,Demo station 70159,Simulated price,Disputanta,VA,,3.77
+70162,Demo station 70162,Simulated price,South Suffolk,VA,,4.14
+70174,Demo station 70174,Simulated price,Capac,MI,,3.87
+70180,Demo station 70180,Simulated price,Wood Dale,IL,,4.05
+70182,Demo station 70182,Simulated price,Blue Earth,MN,,3.37
+70183,Demo station 70183,Simulated price,Orla,TX,,2.94
+70185,Demo station 70185,Simulated price,Kermit,TX,,4.14
+70190,Demo station 70190,Simulated price,Belen,NM,,4.03
+70191,Demo station 70191,Simulated price,Randlett,OK,,3.40
+70192,Demo station 70192,Simulated price,Tioga,LA,,3.40
+70214,Demo station 70214,Simulated price,Austell,GA,,3.43
+70216,Demo station 70216,Simulated price,Gleneagle,CO,,3.94
+70220,Demo station 70220,Simulated price,Statesville,NC,,3.20
+70223,Demo station 70223,Simulated price,Flint,MI,,3.74
+70227,Demo station 70227,Simulated price,Lulu,FL,,3.98
+70236,Demo station 70236,Simulated price,Las Vegas,NM,,3.58
+70238,Demo station 70238,Simulated price,Sonora,TX,,3.50
+70240,Demo station 70240,Simulated price,Washington,UT,,3.05
+70241,Demo station 70241,Simulated price,Minden,NV,,3.52
+70242,Demo station 70242,Simulated price,Northcrest,TX,,3.34
+70247,Demo station 70247,Simulated price,Duncanville,TX,,3.93
+70251,Demo station 70251,Simulated price,Rawls Springs,MS,,4.09
+70254,Demo station 70254,Simulated price,Abilene,KS,,4.13
+70256,Demo station 70256,Simulated price,Wahneta,FL,,3.41
+70258,Demo station 70258,Simulated price,Slayton,MN,,3.23
+70267,Demo station 70267,Simulated price,Millersburg,OR,,3.93
+70268,Demo station 70268,Simulated price,Sigourney,IA,,3.98
+70269,Demo station 70269,Simulated price,North Sioux City,SD,,3.69
+70273,Demo station 70273,Simulated price,Audubon Park,KY,,3.83
+70274,Demo station 70274,Simulated price,Garner,IA,,3.30
+70277,Demo station 70277,Simulated price,Amery,WI,,3.04
+70278,Demo station 70278,Simulated price,Little Chute,WI,,3.30
+70279,Demo station 70279,Simulated price,New Prague,MN,,3.01
+70280,Demo station 70280,Simulated price,Mead,CO,,3.97
+70281,Demo station 70281,Simulated price,Detroit Beach,MI,,3.31
+70291,Demo station 70291,Simulated price,Laramie,WY,,3.28
+70292,Demo station 70292,Simulated price,Bunkerville,NV,,3.17
+70293,Demo station 70293,Simulated price,Cameron,WI,,2.98
+70297,Demo station 70297,Simulated price,Fort Dodge,IA,,3.33
+70298,Demo station 70298,Simulated price,Yemassee,SC,,3.82
+70306,Demo station 70306,Simulated price,Newton,IA,,3.93
+70307,Demo station 70307,Simulated price,Rush City,MN,,3.16
+70308,Demo station 70308,Simulated price,Pulaski,WI,,2.98
+70309,Demo station 70309,Simulated price,Jal,NM,,3.69
+70318,Demo station 70318,Simulated price,Sulphur Springs,TX,,4.04
+70319,Demo station 70319,Simulated price,Wadsworth,OH,,3.58
+70320,Demo station 70320,Simulated price,Jasper,TN,,3.78
+70321,Demo station 70321,Simulated price,Brawley,CA,,4.10
+70323,Demo station 70323,Simulated price,Oakwood,IL,,4.06
+70328,Demo station 70328,Simulated price,Northlake,IL,,3.96
+70331,Demo station 70331,Simulated price,Low Moor,VA,,3.66
+70333,Demo station 70333,Simulated price,Altoona,IA,,3.32
+70334,Demo station 70334,Simulated price,Brodhead,WI,,3.44
+70337,Demo station 70337,Simulated price,Sonora,TX,,3.10
+70341,Demo station 70341,Simulated price,Reidsville,NC,,3.26
+70343,Demo station 70343,Simulated price,North Lakewood,WA,,3.14
+70344,Demo station 70344,Simulated price,Princeton,MN,,3.78
+70345,Demo station 70345,Simulated price,Zeeland,MI,,3.14
+70349,Demo station 70349,Simulated price,Kodak,TN,,3.54
+70351,Demo station 70351,Simulated price,Franklin,ID,,2.96
+70357,Demo station 70357,Simulated price,Columbus,OH,,3.07
+70358,Demo station 70358,Simulated price,Milbank,SD,,3.57
+70359,Demo station 70359,Simulated price,Littlefield,AZ,,4.09
+70360,Demo station 70360,Simulated price,Caldwell,ID,,3.14
+70361,Demo station 70361,Simulated price,Thayne,WY,,4.15
+70375,Demo station 70375,Simulated price,Decatur,TX,,3.05
+70379,Demo station 70379,Simulated price,Cartersville,GA,,3.25
+70380,Demo station 70380,Simulated price,Mount Holly,NC,,3.01
+70383,Demo station 70383,Simulated price,Loxley,AL,,3.56
+70390,Demo station 70390,Simulated price,Kermit,TX,,2.93
+70403,Demo station 70403,Simulated price,Newman Lake,WA,,3.97
+70405,Demo station 70405,Simulated price,Eunice,NM,,4.02
+70406,Demo station 70406,Simulated price,Rochelle,IL,,3.20
+70409,Demo station 70409,Simulated price,Holland,MI,,3.62
+70417,Demo station 70417,Simulated price,Denver,IA,,3.62
+70423,Demo station 70423,Simulated price,Hampshire,IL,,3.86
+70424,Demo station 70424,Simulated price,Bridgeport,MI,,3.97
+70425,Demo station 70425,Simulated price,Slippery Rock,PA,,2.99
+70429,Demo station 70429,Simulated price,Adel,GA,,3.56
+70439,Demo station 70439,Simulated price,Arcadia,LA,,4.07
+70441,Demo station 70441,Simulated price,Warrensburg,MO,,3.91
+70445,Demo station 70445,Simulated price,Oakes,ND,,3.73
+70448,Demo station 70448,Simulated price,Brewerton,NY,,4.05
+70452,Demo station 70452,Simulated price,Westmorland,CA,,3.95
+70456,Demo station 70456,Simulated price,Mercersburg,PA,,3.59
+70459,Demo station 70459,Simulated price,Sioux Falls,SD,,2.96
+70467,Demo station 70467,Simulated price,Chalco,NE,,2.96
+70478,Demo station 70478,Simulated price,Salina,UT,,3.74
+70493,Demo station 70493,Simulated price,Hazen,AR,,3.43
+70495,Demo station 70495,Simulated price,Lake Village,AR,,3.05
+70498,Demo station 70498,Simulated price,Stanley,WI,,3.92
+70508,Demo station 70508,Simulated price,Forest Park,IL,,3.86
+70538,Demo station 70538,Simulated price,Waddy,KY,,2.94
+70539,Demo station 70539,Simulated price,Marshall,IL,,3.09
+70553,Demo station 70553,Simulated price,Worthington,MN,,3.73
+70558,Demo station 70558,Simulated price,Elkhorn,WI,,2.94
+70560,Demo station 70560,Simulated price,Tacna,AZ,,3.65
+70562,Demo station 70562,Simulated price,Mitchellville,TN,,3.52
+70564,Demo station 70564,Simulated price,Avon,OH,,3.46
+70565,Demo station 70565,Simulated price,Estherville,IA,,3.61
+70572,Demo station 70572,Simulated price,Smiths Creek,MI,,3.76
+70574,Demo station 70574,Simulated price,Williamsville,IL,,4.09
+70575,Demo station 70575,Simulated price,McKees Rocks,PA,,3.52
+70576,Demo station 70576,Simulated price,Menomonie,WI,,3.49
+70580,Demo station 70580,Simulated price,Wye,MT,,4.03
+70582,Demo station 70582,Simulated price,Pleasant Valley,IA,,3.92
+70583,Demo station 70583,Simulated price,Willow Springs,MO,,3.21
+70585,Demo station 70585,Simulated price,Andrews,TX,,4.04
+70587,Demo station 70587,Simulated price,Gunnison,UT,,4.07
+70588,Demo station 70588,Simulated price,Smithton,PA,,4.14
+70591,Demo station 70591,Simulated price,Canton,OH,,4.13
+70593,Demo station 70593,Simulated price,Calhoun,GA,,3.06
+70595,Demo station 70595,Simulated price,Oakwood,IL,,2.95
+70596,Demo station 70596,Simulated price,Pendergrass,GA,,4.03
+70598,Demo station 70598,Simulated price,Southaven,MS,,3.86
+70601,Demo station 70601,Simulated price,Abilene,KS,,3.66
+70603,Demo station 70603,Simulated price,New Boston,TX,,3.84
+70604,Demo station 70604,Simulated price,Forest City,IA,,3.46
+70605,Demo station 70605,Simulated price,Cicero,IL,,3.66
+70606,Demo station 70606,Simulated price,Smiths Grove,KY,,3.67
+70607,Demo station 70607,Simulated price,Channahon,IL,,3.20
+70617,Demo station 70617,Simulated price,North Kansas City,MO,,3.04
+70618,Demo station 70618,Simulated price,Obetz,OH,,3.18
+70619,Demo station 70619,Simulated price,Glencoe,MN,,3.26
+70620,Demo station 70620,Simulated price,Rockport,AR,,3.71
+70622,Demo station 70622,Simulated price,Douglassville,PA,,3.86
+70623,Demo station 70623,Simulated price,Bolingbrook,IL,,3.60
+70624,Demo station 70624,Simulated price,Bettendorf,IA,,3.47
+70628,Demo station 70628,Simulated price,Ellensburg,WA,,3.97
+70629,Demo station 70629,Simulated price,North Branch,MN,,3.68
+70630,Demo station 70630,Simulated price,Brimfield,OH,,3.71
+70637,Demo station 70637,Simulated price,Donna,TX,,3.32
+70638,Demo station 70638,Simulated price,Topeka,KS,,3.92
+70641,Demo station 70641,Simulated price,Greenville,VA,,3.72
+70642,Demo station 70642,Simulated price,Edwards,MS,,3.14
+70643,Demo station 70643,Simulated price,Smiths Station,AL,,3.30
+70644,Demo station 70644,Simulated price,Plymouth,MN,,2.98
+70645,Demo station 70645,Simulated price,Windcrest,TX,,3.01
+70647,Demo station 70647,Simulated price,Pyote,TX,,3.78
+70656,Demo station 70656,Simulated price,Milan,MI,,3.80
+70661,Demo station 70661,Simulated price,Oronoco,MN,,3.23
+70662,Demo station 70662,Simulated price,Erie,PA,,3.92
+70666,Demo station 70666,Simulated price,Chicago,IL,,3.19
+70668,Demo station 70668,Simulated price,Schuyler,NE,,3.17
+70670,Demo station 70670,Simulated price,North Salt Lake,UT,,3.54
+70674,Demo station 70674,Simulated price,Ayer,MA,,3.18
+70687,Demo station 70687,Simulated price,Pleasant Gap,PA,,4.09
+70691,Demo station 70691,Simulated price,China Grove,TX,,3.56
+70696,Demo station 70696,Simulated price,Midland,TX,,3.40
+70704,Demo station 70704,Simulated price,Silver Creek,MO,,3.61
+70705,Demo station 70705,Simulated price,Morrisonville,IL,,3.96
+70708,Demo station 70708,Simulated price,Wacousta,MI,,3.29
+70718,Demo station 70718,Simulated price,Brinkley,AR,,3.33
+70723,Demo station 70723,Simulated price,Gang Mills,NY,,3.88
+70724,Demo station 70724,Simulated price,Summerton,SC,,3.90
+70726,Demo station 70726,Simulated price,Belleville,KS,,3.15
+70728,Demo station 70728,Simulated price,Freeman,SD,,3.53
+70739,Demo station 70739,Simulated price,Brookfield,MO,,3.07
+70740,Demo station 70740,Simulated price,Altamont,IL,,3.76
+70745,Demo station 70745,Simulated price,Mountain Lake,MN,,3.15
+70750,Demo station 70750,Simulated price,Blackwell,OK,,3.05
+70751,Demo station 70751,Simulated price,Saukville,WI,,2.99
+70754,Demo station 70754,Simulated price,Douglass,KS,,3.68
+70757,Demo station 70757,Simulated price,McAlester,OK,,4.07
+70759,Demo station 70759,Simulated price,Janesville,MN,,2.96
+70760,Demo station 70760,Simulated price,Seward,NE,,4.07
+70761,Demo station 70761,Simulated price,Kieler,WI,,3.16
+70763,Demo station 70763,Simulated price,Manchester,IA,,3.66
+70764,Demo station 70764,Simulated price,Tonica,IL,,3.11
+70769,Demo station 70769,Simulated price,Nowata,OK,,4.05
+70773,Demo station 70773,Simulated price,Seneca,KS,,3.08
+70774,Demo station 70774,Simulated price,Early,IA,,3.36
+70775,Demo station 70775,Simulated price,Overbrook,KS,,4.04
+70778,Demo station 70778,Simulated price,Tipp City,OH,,3.40
+70779,Demo station 70779,Simulated price,Minden,IA,,3.64
+70783,Demo station 70783,Simulated price,Port Wentworth,GA,,3.22
+70785,Demo station 70785,Simulated price,Forest Acres,SC,,3.00
+70787,Demo station 70787,Simulated price,Eden,GA,,4.01
+70788,Demo station 70788,Simulated price,North Randall,OH,,3.61
+70790,Demo station 70790,Simulated price,New Florence,MO,,2.98
+70791,Demo station 70791,Simulated price,Holladay,TN,,3.08
+70794,Demo station 70794,Simulated price,Carey,OH,,3.50
+70832,Demo station 70832,Simulated price,Sparks,NV,,3.51
+70858,Demo station 70858,Simulated price,Hope Hull,AL,,3.65
+70859,Demo station 70859,Simulated price,Carson City,NV,,3.63
+70860,Demo station 70860,Simulated price,Elko,NV,,3.44
+70873,Demo station 70873,Simulated price,Lulu,FL,,3.71
+70877,Demo station 70877,Simulated price,Russell,IL,,3.61
+70878,Demo station 70878,Simulated price,Malad City,ID,,3.29
+70880,Demo station 70880,Simulated price,Leesport,PA,,3.35
+70882,Demo station 70882,Simulated price,Duncannon,PA,,3.32
+70884,Demo station 70884,Simulated price,Walkersville,MD,,4.03
+70887,Demo station 70887,Simulated price,Madison,GA,,3.38
+70889,Demo station 70889,Simulated price,Conneaut,OH,,3.26
+70890,Demo station 70890,Simulated price,Henrietta,TX,,3.62
+70895,Demo station 70895,Simulated price,Thornburg,VA,,3.27
+70898,Demo station 70898,Simulated price,Pleasant Valley,VA,,3.06
+70902,Demo station 70902,Simulated price,West Lynchburg,VA,,3.91
+70905,Demo station 70905,Simulated price,Mantua,VA,,2.93
+70906,Demo station 70906,Simulated price,Beltsville,MD,,3.84
+70907,Demo station 70907,Simulated price,Jessup,MD,,2.91
+70915,Demo station 70915,Simulated price,Rosedale,MD,,3.07
+70920,Demo station 70920,Simulated price,Harmans,MD,,3.76
+70921,Demo station 70921,Simulated price,Clinton,MD,,3.01
+70926,Demo station 70926,Simulated price,Fullerton,PA,,3.73
+70929,Demo station 70929,Simulated price,Martinsburg,WV,,3.95
+70953,Demo station 70953,Simulated price,Fredericksburg,VA,,3.63
+70963,Demo station 70963,Simulated price,Selma,NC,,3.01
+70971,Demo station 70971,Simulated price,Wyndham,VA,,3.03
+70982,Demo station 70982,Simulated price,Quinton,VA,,2.95
+70996,Demo station 70996,Simulated price,Troy,VA,,3.50
+71002,Demo station 71002,Simulated price,Pantops,VA,,3.47
+71018,Demo station 71018,Simulated price,Vinton,IA,,3.54
+71023,Demo station 71023,Simulated price,Kermit,TX,,3.29
+71024,Demo station 71024,Simulated price,Monmouth,IL,,3.58
+71025,Demo station 71025,Simulated price,New Holstein,WI,,2.91
+71030,Demo station 71030,Simulated price,Flowing Wells,AZ,,3.20
+71032,Demo station 71032,Simulated price,Fallon,NV,,3.45
+71034,Demo station 71034,Simulated price,Cedar City,UT,,3.60
+71037,Demo station 71037,Simulated price,Castanea,PA,,3.83
+71042,Demo station 71042,Simulated price,Carson City,NV,,3.11
+71047,Demo station 71047,Simulated price,Cordes Lakes,AZ,,2.90
+71053,Demo station 71053,Simulated price,Goreville,IL,,3.56
+71055,Demo station 71055,Simulated price,Rural Hill,TN,,3.37
+71056,Demo station 71056,Simulated price,Trinity,AL,,2.90
+71057,Demo station 71057,Simulated price,Madras,OR,,3.35
+71060,Demo station 71060,Simulated price,Lowgap,NC,,3.39
+71061,Demo station 71061,Simulated price,Williston,SC,,3.67
+71062,Demo station 71062,Simulated price,Salina,UT,,3.23
+71064,Demo station 71064,Simulated price,Tuscola,IL,,3.86
+71065,Demo station 71065,Simulated price,Roosevelt,UT,,4.02
+71066,Demo station 71066,Simulated price,Byron,GA,,3.70
+71067,Demo station 71067,Simulated price,Watts Mills,SC,,3.94
+71071,Demo station 71071,Simulated price,Somerset,WI,,3.62
+71072,Demo station 71072,Simulated price,Cordele,GA,,3.44
+71073,Demo station 71073,Simulated price,Marion,IL,,3.52
+71085,Demo station 71085,Simulated price,Greenville,OH,,4.09
+71086,Demo station 71086,Simulated price,West Chicago,IL,,3.52
+71090,Demo station 71090,Simulated price,Panhandle,TX,,3.72
+71094,Demo station 71094,Simulated price,Eddyville,IA,,2.99
+71097,Demo station 71097,Simulated price,Bolingbrook,IL,,3.33
+71098,Demo station 71098,Simulated price,Wysox,PA,,3.65
+71099,Demo station 71099,Simulated price,Monee,IL,,3.49
+71104,Demo station 71104,Simulated price,Summerville,SC,,4.11
+71107,Demo station 71107,Simulated price,Rockwell City,IA,,3.13
+71109,Demo station 71109,Simulated price,Phillips,WI,,3.12
+71118,Demo station 71118,Simulated price,Roscoe,IL,,3.90
+71119,Demo station 71119,Simulated price,Pooler,GA,,3.00
+71126,Demo station 71126,Simulated price,Blythewood,SC,,3.47
+71127,Demo station 71127,Simulated price,Seguin,TX,,2.94
+71131,Demo station 71131,Simulated price,Startex,SC,,3.26
+71136,Demo station 71136,Simulated price,Goldsboro,NC,,3.14
+71140,Demo station 71140,Simulated price,Johnson Creek,WI,,3.97
+71141,Demo station 71141,Simulated price,Lexington,IL,,3.05
+71142,Demo station 71142,Simulated price,New Milford,IL,,3.61
+71144,Demo station 71144,Simulated price,Ortonville,MN,,3.92
+71147,Demo station 71147,Simulated price,Perkins,OK,,3.98
+71150,Demo station 71150,Simulated price,Bliss,ID,,3.13
+71153,Demo station 71153,Simulated price,Osceola,WI,,3.64
+71160,Demo station 71160,Simulated price,Caledonia,MI,,3.74
+71166,Demo station 71166,Simulated price,Montrose,CO,,3.43
+71168,Demo station 71168,Simulated price,Winnemucca,NV,,4.10
+71169,Demo station 71169,Simulated price,Huntington,IN,,3.96
+71170,Demo station 71170,Simulated price,Valley City,ND,,3.65
+71173,Demo station 71173,Simulated price,Pooler,GA,,3.25
+71181,Demo station 71181,Simulated price,Southern Shops,SC,,4.02
+71185,Demo station 71185,Simulated price,Maxatawny,PA,,3.27
+71186,Demo station 71186,Simulated price,Northlake,SC,,3.40
+71188,Demo station 71188,Simulated price,Byron,GA,,3.73
+71189,Demo station 71189,Simulated price,Lexington,SC,,3.00
+71193,Demo station 71193,Simulated price,Bartlesville,OK,,4.14
+71198,Demo station 71198,Simulated price,Saint Charles,MN,,3.26
+71199,Demo station 71199,Simulated price,Hamilton,AL,,3.13
+71202,Demo station 71202,Simulated price,Brookdale,SC,,3.43
+71207,Demo station 71207,Simulated price,Frankfort Square,IL,,3.45
+71209,Demo station 71209,Simulated price,San Antonio,FL,,3.43
+71210,Demo station 71210,Simulated price,Naval Air Station Jrb,TX,,3.14
+71214,Demo station 71214,Simulated price,Lochbuie,CO,,3.49
+71215,Demo station 71215,Simulated price,Windsor,CO,,4.09
+71217,Demo station 71217,Simulated price,Bondurant,IA,,3.29
+71218,Demo station 71218,Simulated price,Fair Grove,MO,,3.17
+71240,Demo station 71240,Simulated price,Hillsboro,TN,,3.20
+71244,Demo station 71244,Simulated price,Marriott-Slaterville,UT,,4.14
+71245,Demo station 71245,Simulated price,Pocatello,ID,,3.56
+71246,Demo station 71246,Simulated price,Amarillo,TX,,3.89
+71247,Demo station 71247,Simulated price,Sandersville,MS,,3.93
+71251,Demo station 71251,Simulated price,Gap,PA,,3.35
+71252,Demo station 71252,Simulated price,Clinton,SC,,2.91
+71255,Demo station 71255,Simulated price,Nelson,MO,,3.58
+71259,Demo station 71259,Simulated price,Saint Elmo,AL,,3.60
+71260,Demo station 71260,Simulated price,Diamond,OH,,2.92
+71262,Demo station 71262,Simulated price,Etna,OH,,3.00
+71263,Demo station 71263,Simulated price,Walsenburg,CO,,4.02
+71264,Demo station 71264,Simulated price,South Valley,NM,,3.99
+71267,Demo station 71267,Simulated price,Plainwell,MI,,3.76
+71270,Demo station 71270,Simulated price,Abilene,TX,,2.92
+71271,Demo station 71271,Simulated price,Dewey,AZ,,3.51
+71276,Demo station 71276,Simulated price,Winston,FL,,3.98
+71278,Demo station 71278,Simulated price,Fort Atkinson,WI,,3.76
+71282,Demo station 71282,Simulated price,Bastrop,TX,,3.11
+71283,Demo station 71283,Simulated price,Hardeeville,SC,,3.44
+71286,Demo station 71286,Simulated price,San Carlos Park,FL,,3.23
+71288,Demo station 71288,Simulated price,Obetz,OH,,4.04
+71289,Demo station 71289,Simulated price,Tice,FL,,3.54
+71290,Demo station 71290,Simulated price,Albany,GA,,4.07
+71291,Demo station 71291,Simulated price,Salem,IL,,2.92
+71298,Demo station 71298,Simulated price,Corsicana,TX,,3.05
+71299,Demo station 71299,Simulated price,Beverly Hills,TX,,3.43
+71307,Demo station 71307,Simulated price,Calvert City,KY,,3.22
+71314,Demo station 71314,Simulated price,Lakeshore,LA,,3.76
+71318,Demo station 71318,Simulated price,Elk Grove Village,IL,,3.39
+71319,Demo station 71319,Simulated price,Mims,FL,,3.08
+71322,Demo station 71322,Simulated price,Crivitz,WI,,3.24
+71324,Demo station 71324,Simulated price,Powdersville,SC,,3.73
+71326,Demo station 71326,Simulated price,Mayfield Heights,OH,,3.94
+71327,Demo station 71327,Simulated price,Laramie,WY,,3.23
+71328,Demo station 71328,Simulated price,Norwood,MA,,3.68
+71329,Demo station 71329,Simulated price,Mc Calla,AL,,3.13
+71336,Demo station 71336,Simulated price,Snyder,TX,,4.02
+71338,Demo station 71338,Simulated price,Fennimore,WI,,3.09
+71339,Demo station 71339,Simulated price,Berwick,IA,,4.03
+71341,Demo station 71341,Simulated price,Burns,TN,,4.06
+71371,Demo station 71371,Simulated price,Sedalia,MO,,4.13
+71377,Demo station 71377,Simulated price,Lochbuie,CO,,4.06
+71379,Demo station 71379,Simulated price,Mabelvale,AR,,4.15
+71381,Demo station 71381,Simulated price,Hayward,WI,,3.11
+71383,Demo station 71383,Simulated price,Ashley,IN,,3.43
+71384,Demo station 71384,Simulated price,Tea,SD,,3.65
+71385,Demo station 71385,Simulated price,Fairborn,OH,,3.97
+71387,Demo station 71387,Simulated price,Newton,IA,,3.93
+71388,Demo station 71388,Simulated price,Wahoo,NE,,3.87
+71390,Demo station 71390,Simulated price,Mitchell,IL,,3.67
+71391,Demo station 71391,Simulated price,Maumelle,AR,,3.46
+71394,Demo station 71394,Simulated price,Alvarado,TX,,3.52
+71398,Demo station 71398,Simulated price,Polk City,IA,,3.04
+71399,Demo station 71399,Simulated price,Bates City,MO,,3.61
+71406,Demo station 71406,Simulated price,Glendale,AZ,,3.24
+71428,Demo station 71428,Simulated price,Belleville,WI,,3.18
+71429,Demo station 71429,Simulated price,Tolleson,AZ,,3.44
+71434,Demo station 71434,Simulated price,Sheldon,IA,,3.91
+71435,Demo station 71435,Simulated price,Paw Creek,NC,,3.49
+71440,Demo station 71440,Simulated price,Spokane Valley,WA,,3.57
+71444,Demo station 71444,Simulated price,Strafford,MO,,3.70
+71446,Demo station 71446,Simulated price,Eldridge,IA,,3.39
+71447,Demo station 71447,Simulated price,Winneconne,WI,,3.92
+71450,Demo station 71450,Simulated price,Los Lunas,NM,,3.16
+71461,Demo station 71461,Simulated price,Texline,TX,,3.75
+71474,Demo station 71474,Simulated price,Paige,TX,,4.06
+71479,Demo station 71479,Simulated price,Tate,GA,,3.44
+71480,Demo station 71480,Simulated price,Dalhart,TX,,4.03
+71482,Demo station 71482,Simulated price,Malmstrom Afb,MT,,3.51
+71484,Demo station 71484,Simulated price,Cordele,GA,,3.85
+71485,Demo station 71485,Simulated price,Lancaster,SC,,3.02
+71487,Demo station 71487,Simulated price,Fillmore,UT,,3.52
+71488,Demo station 71488,Simulated price,Kimball,SD,,3.79
+71490,Demo station 71490,Simulated price,Edwardsville,AL,,3.75
+71491,Demo station 71491,Simulated price,Matthews,MO,,4.09
+71492,Demo station 71492,Simulated price,Leavenworth,IN,,3.01
+71494,Demo station 71494,Simulated price,Batavia,NY,,3.90
+71498,Demo station 71498,Simulated price,Antigo,WI,,3.61
+71503,Demo station 71503,Simulated price,Garden City,KS,,3.84
+71505,Demo station 71505,Simulated price,East Troy,WI,,3.53
+71510,Demo station 71510,Simulated price,Frankfort,KY,,3.84
+71512,Demo station 71512,Simulated price,Tangelo Park,FL,,2.92
+71514,Demo station 71514,Simulated price,Santa Teresa,NM,,3.12
+71516,Demo station 71516,Simulated price,Ripley,NY,,3.72
+71518,Demo station 71518,Simulated price,Forrest City,AR,,3.37
+71519,Demo station 71519,Simulated price,Montgomery,AL,,3.37
+71523,Demo station 71523,Simulated price,Cottondale,AL,,3.07
+71526,Demo station 71526,Simulated price,Waterloo,NY,,3.02
+71536,Demo station 71536,Simulated price,South Valley,NM,,3.02
+71556,Demo station 71556,Simulated price,Thorp,WI,,3.81
+71562,Demo station 71562,Simulated price,Fultonville,NY,,3.18
+71565,Demo station 71565,Simulated price,Horizon City,TX,,2.95
+71571,Demo station 71571,Simulated price,Hill 'n Dale,FL,,3.35
+71572,Demo station 71572,Simulated price,Prince George,VA,,3.92
+71575,Demo station 71575,Simulated price,Irving,TX,,3.32
+71578,Demo station 71578,Simulated price,Saginaw,AL,,3.86
+71580,Demo station 71580,Simulated price,Elwood,UT,,3.54
+71582,Demo station 71582,Simulated price,Pageland,SC,,3.75
+71583,Demo station 71583,Simulated price,Crooked Lake Park,FL,,3.92
+71586,Demo station 71586,Simulated price,Livingston,NY,,3.90
+71600,Demo station 71600,Simulated price,Fairfield,TX,,3.89
+71607,Demo station 71607,Simulated price,Cascade Valley,WA,,3.97
+71609,Demo station 71609,Simulated price,Henryetta,OK,,3.93
+71612,Demo station 71612,Simulated price,Yulee,FL,,3.34
+71614,Demo station 71614,Simulated price,Grover,NC,,3.44
+71617,Demo station 71617,Simulated price,Chiefland,FL,,3.92
+71618,Demo station 71618,Simulated price,Cameron,MO,,3.31
+71619,Demo station 71619,Simulated price,McLeansville,NC,,3.46
+71622,Demo station 71622,Simulated price,Tillmans Corner,AL,,3.31
+71624,Demo station 71624,Simulated price,West Wendover,NV,,3.28
+71625,Demo station 71625,Simulated price,Alamosa,CO,,3.09
+71628,Demo station 71628,Simulated price,Calera,AL,,3.72
+71630,Demo station 71630,Simulated price,Pilot Mountain,NC,,2.94
+71631,Demo station 71631,Simulated price,Decatur,AL,,3.68
+71632,Demo station 71632,Simulated price,Rincon,GA,,3.20
+71640,Demo station 71640,Simulated price,Bethlehem,GA,,3.66
+71642,Demo station 71642,Simulated price,Page,AZ,,3.67
+71643,Demo station 71643,Simulated price,Alvarado,TX,,3.31
+71647,Demo station 71647,Simulated price,Rolla,MO,,3.04
+71648,Demo station 71648,Simulated price,Clarksville,TN,,3.81
+71651,Demo station 71651,Simulated price,Buda,TX,,4.15
+71653,Demo station 71653,Simulated price,Durango,CO,,3.95
+71656,Demo station 71656,Simulated price,Appleton,MN,,3.45
+71659,Demo station 71659,Simulated price,Willington,CT,,3.13
+71661,Demo station 71661,Simulated price,Clarksville,AR,,4.00
+71664,Demo station 71664,Simulated price,Martinsburg,WV,,3.41
+71667,Demo station 71667,Simulated price,Hill 'n Dale,FL,,3.17
+71672,Demo station 71672,Simulated price,Glen Rose,TX,,2.90
+71673,Demo station 71673,Simulated price,Northlake,SC,,3.05
+71688,Demo station 71688,Simulated price,Beloit,WI,,3.78
+71689,Demo station 71689,Simulated price,Germantown,WI,,3.43
+71697,Demo station 71697,Simulated price,Brookville,PA,,3.05
+71698,Demo station 71698,Simulated price,Iowa City,IA,,3.81
+71699,Demo station 71699,Simulated price,Pleasant Prairie,WI,,3.35
+71700,Demo station 71700,Simulated price,Perry,FL,,3.27
+71704,Demo station 71704,Simulated price,Sunnyvale,TX,,4.05
+71705,Demo station 71705,Simulated price,Odem,TX,,3.84
+71712,Demo station 71712,Simulated price,Green River,UT,,3.13
+71713,Demo station 71713,Simulated price,State University,AR,,3.19
+71714,Demo station 71714,Simulated price,Three Lakes,FL,,3.43
+71717,Demo station 71717,Simulated price,Delavan,WI,,3.62
+71719,Demo station 71719,Simulated price,Columbus,MN,,3.83
+71721,Demo station 71721,Simulated price,Washington,IN,,3.07
+71726,Demo station 71726,Simulated price,Saint Peter,MN,,3.01
+71735,Demo station 71735,Simulated price,Pasco,WA,,3.93
+71738,Demo station 71738,Simulated price,Platteville,WI,,3.62
+71771,Demo station 71771,Simulated price,Bolivar,MO,,3.84
+71772,Demo station 71772,Simulated price,Saint Croix Falls,WI,,4.14
+71773,Demo station 71773,Simulated price,Toledo,IA,,3.83
+71787,Demo station 71787,Simulated price,Falls City,NE,,3.52
+71792,Demo station 71792,Simulated price,Windom,MN,,3.39
+71794,Demo station 71794,Simulated price,Ironwood,MI,,3.73
+71795,Demo station 71795,Simulated price,LaGrange,GA,,3.69
+71798,Demo station 71798,Simulated price,Castle Rock,WA,,3.48
+71801,Demo station 71801,Simulated price,Le Mars,IA,,3.98
+71803,Demo station 71803,Simulated price,Midland,TX,,3.34
+71805,Demo station 71805,Simulated price,Smyrna,TN,,4.12
+71808,Demo station 71808,Simulated price,East Brainerd,TN,,3.10
+71811,Demo station 71811,Simulated price,East Petersburg,PA,,2.93
+71816,Demo station 71816,Simulated price,Nephi,UT,,3.77
+71822,Demo station 71822,Simulated price,Lenorah,TX,,3.98
+71826,Demo station 71826,Simulated price,Bessemer,MI,,3.64
+71827,Demo station 71827,Simulated price,Cokato,MN,,3.35
+71830,Demo station 71830,Simulated price,Brinkley,AR,,3.01
+71831,Demo station 71831,Simulated price,Perry,OK,,3.64
+71837,Demo station 71837,Simulated price,Frederick,MD,,3.30
+71839,Demo station 71839,Simulated price,Lyon Station,PA,,3.81
+71840,Demo station 71840,Simulated price,Dartmouth,MA,,3.39
+71855,Demo station 71855,Simulated price,Galeville,NY,,3.59
+71856,Demo station 71856,Simulated price,North Corbin,KY,,3.08
+71857,Demo station 71857,Simulated price,Vaucluse,SC,,3.64
+71858,Demo station 71858,Simulated price,Claiborne,LA,,3.76
+71862,Demo station 71862,Simulated price,Madison,OH,,4.05
+71865,Demo station 71865,Simulated price,Rockwall,TX,,4.14
+71866,Demo station 71866,Simulated price,Heritage Creek,KY,,3.62
+71868,Demo station 71868,Simulated price,Lecanto,FL,,3.34
+71870,Demo station 71870,Simulated price,Sylacauga,AL,,3.17
+71871,Demo station 71871,Simulated price,Durand,WI,,3.68
+71874,Demo station 71874,Simulated price,Bedford,PA,,4.07
+71875,Demo station 71875,Simulated price,Carthage,TX,,4.06
+71876,Demo station 71876,Simulated price,Philadelphia,TN,,3.62
+71887,Demo station 71887,Simulated price,Greenwood,NE,,4.12
+71898,Demo station 71898,Simulated price,Normal,IL,,3.07
+71899,Demo station 71899,Simulated price,Muscatine,IA,,4.10
+71904,Demo station 71904,Simulated price,Madison,OH,,3.97
+71913,Demo station 71913,Simulated price,West Newton,IN,,4.09
+71914,Demo station 71914,Simulated price,Hopkinsville,KY,,3.52
+71925,Demo station 71925,Simulated price,Lookout Mountain,TN,,3.21
+71926,Demo station 71926,Simulated price,Grandview,MO,,3.43
+71931,Demo station 71931,Simulated price,Remerton,GA,,3.14
+71932,Demo station 71932,Simulated price,Logansport,IN,,3.55
+71935,Demo station 71935,Simulated price,Albany,NY,,3.44
+71936,Demo station 71936,Simulated price,Wichita Falls,TX,,3.90
+71941,Demo station 71941,Simulated price,Opelika,AL,,3.64
+71944,Demo station 71944,Simulated price,Texarkana,AR,,3.62
+71945,Demo station 71945,Simulated price,Palestine,AR,,3.95
+71968,Demo station 71968,Simulated price,Grand Ridge,FL,,3.67
+71976,Demo station 71976,Simulated price,Jacksonville,FL,,3.73
+71977,Demo station 71977,Simulated price,Montgomery,IL,,3.57
+71982,Demo station 71982,Simulated price,Magna,UT,,3.61
+71983,Demo station 71983,Simulated price,Sidney,NE,,3.15
+71992,Demo station 71992,Simulated price,Bridgeville,DE,,2.96
+71995,Demo station 71995,Simulated price,Clines Corners,NM,,3.46
+71999,Demo station 71999,Simulated price,Duncan,SC,,3.72
+72000,Demo station 72000,Simulated price,Venice,FL,,3.89
+72003,Demo station 72003,Simulated price,Blythewood,SC,,3.09
+72004,Demo station 72004,Simulated price,Seaford,DE,,3.80
+72019,Demo station 72019,Simulated price,Post,TX,,4.09
+72026,Demo station 72026,Simulated price,Richardton,ND,,3.04
+72038,Demo station 72038,Simulated price,McComb,MS,,4.05
+72039,Demo station 72039,Simulated price,Hosford,FL,,2.96
+72045,Demo station 72045,Simulated price,Helper,UT,,3.36
+72054,Demo station 72054,Simulated price,Guntown,MS,,3.66
+72060,Demo station 72060,Simulated price,Scooba,MS,,3.55
+72066,Demo station 72066,Simulated price,Seguin,TX,,3.46
+72067,Demo station 72067,Simulated price,Castroville,TX,,3.37
+72100,Demo station 72100,Simulated price,Byhalia,MS,,3.84
+72122,Demo station 72122,Simulated price,Turtle Lake,WI,,3.22
+72124,Demo station 72124,Simulated price,East Rochester,PA,,2.99
+72134,Demo station 72134,Simulated price,Parkman,OH,,3.44
+72142,Demo station 72142,Simulated price,Union,MI,,3.70
+72143,Demo station 72143,Simulated price,Phillipsburg,KS,,4.03
+72155,Demo station 72155,Simulated price,Newkirk,OK,,3.77
+72188,Demo station 72188,Simulated price,Garyville,LA,,3.15
+72189,Demo station 72189,Simulated price,Trenton,OH,,3.09
+72194,Demo station 72194,Simulated price,Calumet Park,IL,,2.94
+72195,Demo station 72195,Simulated price,Delaware,NJ,,3.36
+72205,Demo station 72205,Simulated price,Bainbridge,GA,,3.06
+72215,Demo station 72215,Simulated price,Port Byron,NY,,3.94
+72217,Demo station 72217,Simulated price,West Lynchburg,VA,,3.65
+72225,Demo station 72225,Simulated price,Moorefield,WV,,3.70
+72230,Demo station 72230,Simulated price,Apex,NC,,2.92
+72233,Demo station 72233,Simulated price,New Deal,TX,,3.24
+72236,Demo station 72236,Simulated price,Townsend,VA,,3.67
+72240,Demo station 72240,Simulated price,Cockeysville,MD,,3.77
+72241,Demo station 72241,Simulated price,Pennsauken,NJ,,3.92
+72243,Demo station 72243,Simulated price,Shepherdsville,KY,,4.07
+72250,Demo station 72250,Simulated price,Rockmart,GA,,3.49
+72261,Demo station 72261,Simulated price,Shannon,MS,,3.99
+72262,Demo station 72262,Simulated price,Colonial Heights,VA,,3.85
+72263,Demo station 72263,Simulated price,Midland,GA,,3.18
+72266,Demo station 72266,Simulated price,Frankewing,TN,,4.14
+72267,Demo station 72267,Simulated price,Sleepy Hollow,IL,,3.55
+72281,Demo station 72281,Simulated price,Abingdon,MD,,3.49
+72288,Demo station 72288,Simulated price,Sylvania,OH,,3.11
+72296,Demo station 72296,Simulated price,Post,TX,,3.15
+72303,Demo station 72303,Simulated price,Ellisville,MS,,3.68
+72310,Demo station 72310,Simulated price,Aripeka,FL,,3.00
+72320,Demo station 72320,Simulated price,Lebanon,TN,,4.13
+72331,Demo station 72331,Simulated price,Tupelo,OK,,4.11
+72335,Demo station 72335,Simulated price,Galion,OH,,3.88
+72339,Demo station 72339,Simulated price,Hiland Park,FL,,2.94
+72345,Demo station 72345,Simulated price,Toppenish,WA,,3.21
+72347,Demo station 72347,Simulated price,Albion,MI,,3.91
+72350,Demo station 72350,Simulated price,DeKalb,IL,,3.86
+72351,Demo station 72351,Simulated price,Lafayette,IN,,4.11
+72368,Demo station 72368,Simulated price,Jacumba Hot Springs,CA,,3.02
+72376,Demo station 72376,Simulated price,Donalsonville,GA,,3.66
+72394,Demo station 72394,Simulated price,West Pelzer,SC,,4.11
+72395,Demo station 72395,Simulated price,Gatesville,TX,,4.00
+72403,Demo station 72403,Simulated price,Raleigh,NC,,3.58
+72428,Demo station 72428,Simulated price,Pearl,MS,,3.64
+72429,Demo station 72429,Simulated price,Garden City,GA,,3.39
+72438,Demo station 72438,Simulated price,Broadview,IL,,4.13
+72440,Demo station 72440,Simulated price,Emmitsburg,MD,,3.33
+72441,Demo station 72441,Simulated price,Coudersport,PA,,3.06
+72442,Demo station 72442,Simulated price,New Stanton,PA,,3.02
+72443,Demo station 72443,Simulated price,Greencastle,PA,,3.40
+72444,Demo station 72444,Simulated price,Hickory,NC,,3.08
+72445,Demo station 72445,Simulated price,Mineral Ridge,OH,,3.16
+72446,Demo station 72446,Simulated price,Mount Jewett,PA,,3.47
+72448,Demo station 72448,Simulated price,Morrison,TN,,2.92
+72456,Demo station 72456,Simulated price,Duncan,SC,,3.13
+72459,Demo station 72459,Simulated price,Three Oaks,FL,,4.07
+72471,Demo station 72471,Simulated price,Romeoville,IL,,2.93
+72481,Demo station 72481,Simulated price,Wanamingo,MN,,2.91
+72483,Demo station 72483,Simulated price,Austin,IN,,3.14
+72486,Demo station 72486,Simulated price,Bennett,CO,,4.14
+72489,Demo station 72489,Simulated price,Wanatah,IN,,4.07
+72495,Demo station 72495,Simulated price,Amarillo,TX,,4.08
+72548,Demo station 72548,Simulated price,Idabel,OK,,3.73
+72559,Demo station 72559,Simulated price,Madison,MS,,3.95
+72561,Demo station 72561,Simulated price,Dacono,CO,,3.24
+72563,Demo station 72563,Simulated price,Creola,AL,,3.23
+72566,Demo station 72566,Simulated price,Parachute,CO,,2.95
+72571,Demo station 72571,Simulated price,Terrace Heights,WA,,3.42
+72574,Demo station 72574,Simulated price,Willcox,AZ,,3.61
+72577,Demo station 72577,Simulated price,Lansing,IL,,3.55
+72578,Demo station 72578,Simulated price,Byram,MS,,3.58
+72579,Demo station 72579,Simulated price,Cherryvale,SC,,2.94
+72583,Demo station 72583,Simulated price,Fernville,PA,,3.41
+72590,Demo station 72590,Simulated price,Wells,NV,,3.22
+72592,Demo station 72592,Simulated price,Effingham,IL,,3.76
+72594,Demo station 72594,Simulated price,Nash,TX,,2.95
+72603,Demo station 72603,Simulated price,Warren Park,IN,,3.63
+72611,Demo station 72611,Simulated price,Gwinn,MI,,3.88
+72622,Demo station 72622,Simulated price,Dexter,MO,,3.15
+72640,Demo station 72640,Simulated price,Harvey,MI,,3.19
+72642,Demo station 72642,Simulated price,Tonopah,NV,,3.56
+72644,Demo station 72644,Simulated price,Timnath,CO,,2.92
+72645,Demo station 72645,Simulated price,Rillito,AZ,,3.46
+72648,Demo station 72648,Simulated price,Canon City,CO,,4.08
+72649,Demo station 72649,Simulated price,Jackpot,NV,,4.00
+72666,Demo station 72666,Simulated price,Adel,GA,,4.04
+72668,Demo station 72668,Simulated price,Rio Rico,AZ,,3.75
+72672,Demo station 72672,Simulated price,Hearne,TX,,3.65
+72676,Demo station 72676,Simulated price,Worthington,MN,,2.95
+72677,Demo station 72677,Simulated price,Iron Mountain,MI,,3.05
+72682,Demo station 72682,Simulated price,American Fork,UT,,4.01
+72687,Demo station 72687,Simulated price,Redwood Falls,MN,,3.78
+72688,Demo station 72688,Simulated price,Lisbon,OH,,3.44
+72689,Demo station 72689,Simulated price,McQueeney,TX,,3.85
+72694,Demo station 72694,Simulated price,Fountain Inn,SC,,4.02
+72699,Demo station 72699,Simulated price,Glendale Heights,IL,,3.83
+72700,Demo station 72700,Simulated price,Boneville,GA,,3.38
+72702,Demo station 72702,Simulated price,Blanchard,LA,,3.27
+72705,Demo station 72705,Simulated price,Prince George,VA,,3.89
+72706,Demo station 72706,Simulated price,Lowgap,NC,,3.29
+72710,Demo station 72710,Simulated price,Meadow View Addition,SD,,3.14
+72711,Demo station 72711,Simulated price,Roberts,WI,,3.51
+72728,Demo station 72728,Simulated price,Crete,NE,,3.57
+72734,Demo station 72734,Simulated price,West Haven,CT,,3.24
+72735,Demo station 72735,Simulated price,Brookdale,SC,,3.15
+72738,Demo station 72738,Simulated price,Jefferson City,MO,,3.15
+72740,Demo station 72740,Simulated price,Elm Creek,NE,,3.98
+72741,Demo station 72741,Simulated price,Dwight,IL,,3.43
+72745,Demo station 72745,Simulated price,Watertown,NY,,3.17
+72747,Demo station 72747,Simulated price,Mentmore,NM,,3.30
+72750,Demo station 72750,Simulated price,Hillsboro,TX,,2.96
+72752,Demo station 72752,Simulated price,Saraland,AL,,3.09
+72753,Demo station 72753,Simulated price,Amarillo,TX,,4.13
+72754,Demo station 72754,Simulated price,Griffin,GA,,3.20
+72757,Demo station 72757,Simulated price,Nicholson,MS,,2.95
+72759,Demo station 72759,Simulated price,Lamesa,TX,,3.21
+72764,Demo station 72764,Simulated price,Windsor Locks,CT,,3.05
+72766,Demo station 72766,Simulated price,Rhome,TX,,3.48
+72767,Demo station 72767,Simulated price,Mead,CO,,3.91
+72768,Demo station 72768,Simulated price,Bourbonnais,IL,,3.92
+72771,Demo station 72771,Simulated price,Gantt,SC,,3.06
+72773,Demo station 72773,Simulated price,Hutchins,TX,,3.39
+72776,Demo station 72776,Simulated price,Sycamore,GA,,3.75
+72778,Demo station 72778,Simulated price,Sioux Center,IA,,3.68
+72781,Demo station 72781,Simulated price,New Concord,OH,,3.51
+72782,Demo station 72782,Simulated price,North Jackson,OH,,3.50
+72786,Demo station 72786,Simulated price,Newton,KS,,3.11
+72787,Demo station 72787,Simulated price,Moore,OK,,3.19
+72788,Demo station 72788,Simulated price,Berkley,CO,,4.15
+72789,Demo station 72789,Simulated price,Gonzales,LA,,3.09
+72791,Demo station 72791,Simulated price,Cortez,CO,,2.94
+72797,Demo station 72797,Simulated price,Melrose,MN,,3.96
+72798,Demo station 72798,Simulated price,Rock Rapids,IA,,3.51
+72799,Demo station 72799,Simulated price,Dixon,IL,,3.46
+72801,Demo station 72801,Simulated price,Beebe,AR,,3.93
+72804,Demo station 72804,Simulated price,Nashville,TN,,3.42
+72806,Demo station 72806,Simulated price,Hosston,LA,,3.54
+72810,Demo station 72810,Simulated price,Tulsa,OK,,3.27
+72815,Demo station 72815,Simulated price,Champaign,IL,,3.20
+72817,Demo station 72817,Simulated price,Salado,TX,,3.86
+72819,Demo station 72819,Simulated price,Larga Vista,TX,,3.34
+72837,Demo station 72837,Simulated price,Loving,NM,,4.05
+72857,Demo station 72857,Simulated price,Yukon,OK,,3.44
+72859,Demo station 72859,Simulated price,Crawfordsville,IN,,3.79
+72861,Demo station 72861,Simulated price,Vance,AL,,3.41
+72863,Demo station 72863,Simulated price,Cleveland,MS,,3.53
+72864,Demo station 72864,Simulated price,Bainbridge,GA,,3.65
+72867,Demo station 72867,Simulated price,South Hills,MT,,3.40
+72868,Demo station 72868,Simulated price,Idaho Falls,ID,,3.03
+72869,Demo station 72869,Simulated price,Gillette,WY,,3.85
+72871,Demo station 72871,Simulated price,Yuma,AZ,,3.52
+72873,Demo station 72873,Simulated price,Cherry Valley,IL,,3.98
+72874,Demo station 72874,Simulated price,New Braunfels,TX,,3.40
+72876,Demo station 72876,Simulated price,Fountain Inn,SC,,3.15
+72879,Demo station 72879,Simulated price,Comfort,TX,,4.09
+72882,Demo station 72882,Simulated price,Okemah,OK,,3.62
+72891,Demo station 72891,Simulated price,Merrionette Park,IL,,2.93
+72894,Demo station 72894,Simulated price,Alvord,TX,,2.92
+72896,Demo station 72896,Simulated price,Corsicana,TX,,3.52
+72908,Demo station 72908,Simulated price,Dallas,NC,,3.09
+72916,Demo station 72916,Simulated price,Ellsworth,KS,,3.42
+72920,Demo station 72920,Simulated price,Saint Peters,MO,,4.04
+72926,Demo station 72926,Simulated price,Scottville,MI,,3.70
+72934,Demo station 72934,Simulated price,Corpus Christi,TX,,3.56
+72936,Demo station 72936,Simulated price,Bushnell,FL,,3.64
+72940,Demo station 72940,Simulated price,Clarksville,TN,,3.40
+72944,Demo station 72944,Simulated price,Lubbock,TX,,3.65
+72963,Demo station 72963,Simulated price,Colorado Springs,CO,,3.77
+72975,Demo station 72975,Simulated price,Hope Mills,NC,,3.07
+72981,Demo station 72981,Simulated price,Madison,AL,,4.11
+72982,Demo station 72982,Simulated price,Breaux Bridge,LA,,3.87
+72987,Demo station 72987,Simulated price,Pecos,TX,,3.36
+72995,Demo station 72995,Simulated price,Baker City,OR,,3.08
+72996,Demo station 72996,Simulated price,North Lima,OH,,4.04
+73016,Demo station 73016,Simulated price,Statesboro,GA,,3.24
+73035,Demo station 73035,Simulated price,Sparks,TX,,3.91
+73041,Demo station 73041,Simulated price,Hampton,GA,,2.92
+73043,Demo station 73043,Simulated price,Las Vegas,NM,,2.99
+73044,Demo station 73044,Simulated price,Lincoln,ID,,3.59
+73056,Demo station 73056,Simulated price,Pope Army Airfield,NC,,3.55
+73065,Demo station 73065,Simulated price,Emerson,GA,,3.59
+73066,Demo station 73066,Simulated price,Littletown,AZ,,3.37
+73072,Demo station 73072,Simulated price,Monee,IL,,3.56
+73075,Demo station 73075,Simulated price,Eunice,NM,,3.17
+73076,Demo station 73076,Simulated price,Kremmling,CO,,3.50
+73078,Demo station 73078,Simulated price,Coachella,CA,,3.50
+73080,Demo station 73080,Simulated price,Unionville,GA,,3.87
+73083,Demo station 73083,Simulated price,Tiffin,IA,,2.90
+73090,Demo station 73090,Simulated price,East Flat Rock,NC,,3.34
+73092,Demo station 73092,Simulated price,Live Oak,TX,,3.07
+73093,Demo station 73093,Simulated price,Lockport,IL,,3.06
+73095,Demo station 73095,Simulated price,Richland,MS,,3.07
+73117,Demo station 73117,Simulated price,Baker City,OR,,3.50
+73120,Demo station 73120,Simulated price,Dubuque,IA,,4.00
+73126,Demo station 73126,Simulated price,Mondovi,WI,,2.98
+73131,Demo station 73131,Simulated price,Faith,NC,,3.35

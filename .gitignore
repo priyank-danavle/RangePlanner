@@ -1,0 +1,18 @@
+.venv/
+env/
+.env
+__pycache__/
+*.py[cod]
+*.sqlite3
+.cache/
+.ruff_cache/
+staticfiles/
+.DS_Store
+# The assessment attachment goes in data/ for local use only.
+data/fuel-prices*.csv
+
+# Local deliverables and private exports
+/local/
+*.mp4
+*.zip
+.env.*
